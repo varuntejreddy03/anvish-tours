@@ -8,14 +8,16 @@
   if (window.gsap) {
     gsap.registerPlugin(ScrollTrigger);
     // Hero entrance
-    const tl = gsap.timeline({defaults:{ease:'power3.out'}});
+    const tl = gsap.timeline({defaults:{ease:'power3.out',immediateRender:false},onComplete:()=>gsap.set('.hero-kicker,.hero-photo h1,.hero-photo .lede,.trust-chips li,.hero-btns .btn,.page-hero .kicker,.page-hero h1,.page-hero .lede',{clearProps:'opacity,transform,visibility'})});
+    setTimeout(()=>{tl.progress(1);gsap.set('.hero-kicker,.hero-photo h1,.hero-photo .lede,.trust-chips li,.hero-btns .btn,.hero-picker',{clearProps:'opacity,visibility'});document.querySelectorAll('.hero-copy,.hero-picker').forEach(e=>e.classList.add('force-visible'))},2600);
     tl.from('.hero-kicker',{y:24,opacity:0,duration:.7})
       .from('.hero-photo h1',{y:44,opacity:0,duration:.9},'-=.45')
       .from('.hero-photo .lede',{y:28,opacity:0,duration:.7},'-=.55')
       .from('.trust-chips li',{y:18,opacity:0,stagger:.09,duration:.5},'-=.4')
       .from('.hero-btns .btn',{y:18,opacity:0,stagger:.1,duration:.5},'-=.3')
       .from('.hero-picker',{x:56,opacity:0,duration:.9},'-=.7')
-      .from('.page-hero .kicker, .page-hero h1, .page-hero .lede',{y:34,opacity:0,stagger:.12,duration:.8},0);
+      ;
+    if(document.querySelector('.page-hero'))tl.from('.page-hero .kicker, .page-hero h1, .page-hero .lede',{y:34,opacity:0,stagger:.12,duration:.8},0);
     // Gentle float on the picker card
     gsap.to('.hero-picker',{y:-8,duration:3.2,ease:'sine.inOut',yoyo:true,repeat:-1,delay:1.4});
     // Scroll reveals: cards, vehicle cards, images, CTA
@@ -25,7 +27,7 @@
         {y:0,opacity:1,scale:1,duration:.85,stagger:.09,ease:'power3.out',overwrite:true})
     });
     gsap.utils.toArray('.sec-head,.cta').forEach(el=>{
-      gsap.from(el,{y:40,opacity:0,duration:.9,ease:'power3.out',
+      gsap.from(el,{y:40,opacity:0,duration:.9,ease:'power3.out',immediateRender:false,clearProps:'opacity,transform',
         scrollTrigger:{trigger:el,start:'top 86%'}});
     });
     // Image parallax inside slots
@@ -38,7 +40,7 @@
       scrollTrigger:{trigger:'.hero-photo',start:'top top',end:'bottom top',scrub:true}});
     // Section numbers count feel: pop in
     gsap.utils.toArray('.card .num').forEach(n=>{
-      gsap.from(n,{scale:.5,opacity:0,duration:.7,ease:'back.out(2)',
+      gsap.from(n,{scale:.5,opacity:0,duration:.7,ease:'back.out(2)',immediateRender:false,clearProps:'opacity,transform',
         scrollTrigger:{trigger:n,start:'top 90%'}});
     });
   }

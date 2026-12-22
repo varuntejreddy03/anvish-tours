@@ -1,6 +1,6 @@
 const menu=document.querySelector('.menu'),links=document.querySelector('.links');
-const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('pre');e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08,rootMargin:'0px 0px -4% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight*.92)el.classList.add('pre');else el.classList.add('in');io.observe(el)});
 const rec=document.getElementById('rec'),wa=document.getElementById('seat-wa');
 document.querySelectorAll('.seat').forEach(b=>b.addEventListener('click',()=>{
  document.querySelectorAll('.seat').forEach(x=>x.classList.remove('on'));b.classList.add('on');
@@ -22,12 +22,13 @@ document.querySelectorAll('h1,h2').forEach(h=>{if(h.dataset.split)return;h.datas
  c.textContent.split(/(\s+)/).forEach(w=>{if(!w.trim()){f.append(w);return}const o=document.createElement('span');o.className='word';o.innerHTML='<span>'+w+'</span>';f.append(o)});c.replaceWith(f)}
  else if(c.nodeType===1&&c.tagName!=='BR')walk(c)})};walk(h);
  h.querySelectorAll('.word>span').forEach((s,i)=>s.style.transitionDelay=(i*70)+'ms');
- new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){h.classList.add('in');o.disconnect()}}),{threshold:.25}).observe(h)});
+ if(h.getBoundingClientRect().top<innerHeight){h.classList.add('in')}else{h.classList.add('pre');new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){h.classList.remove('pre');h.classList.add('in');o.disconnect()}}),{threshold:.15}).observe(h)}});
 document.querySelectorAll('.grid,.gallery,.grid2').forEach(g=>[...g.children].forEach((c,i)=>c.style.transitionDelay=(i*90)+'ms'));
-const io2=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.12});
-document.querySelectorAll('.reveal-l,.reveal-r,.reveal-z').forEach(el=>io2.observe(el));
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('pre');e.target.classList.add('in');io2.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.reveal-l,.reveal-r,.reveal-z').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight*.92)el.classList.add('pre');else el.classList.add('in');io2.observe(el)});
 
-setTimeout(()=>document.querySelectorAll("h1,h2,.reveal,.reveal-l,.reveal-r,.reveal-z").forEach(e=>{const r=e.getBoundingClientRect();if(r.top<innerHeight)e.classList.add("in")}),1200);
+const forceVisible=()=>document.querySelectorAll("h1,h2,.reveal,.reveal-l,.reveal-r,.reveal-z,.hero-kicker,.hero-photo .lede,.trust-chips li,.hero-btns .btn,.hero-picker,.page-hero .kicker,.page-hero .lede").forEach(e=>{const r=e.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0){e.classList.remove('pre');e.classList.add('in','force-visible');e.style.opacity='1';e.style.visibility='visible'}});
+setTimeout(forceVisible,900);setTimeout(forceVisible,2200);addEventListener('load',()=>setTimeout(forceVisible,600));
 
 // v5: hide sticky bar when footer is in view so it never covers footer buttons
 const stickyBar=document.querySelector('.sticky'),footEl=document.querySelector('footer');

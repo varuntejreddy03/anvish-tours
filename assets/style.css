@@ -325,3 +325,31 @@ footer{padding:52px 0 32px}
 .strip-item:hover img{transform:scale(1.07)}
 .strip-item figcaption{position:absolute;left:14px;bottom:14px;background:rgba(4,20,38,.78);color:#fff;font-weight:900;font-size:13px;padding:7px 13px;border-radius:999px;backdrop-filter:blur(6px)}
 @media(max-width:860px){.strip-item img{height:210px}.card-img{height:140px}}
+
+/* v13 compact premium mobile menu */
+.nav-ico,.menu-foot{display:none}
+@media(max-width:860px){
+  .menu{min-height:44px;padding:0 14px;border-radius:13px;box-shadow:0 8px 20px rgba(7,31,61,.28)}
+  .menu[aria-expanded="true"]{background:#c9a24b;color:#071f3d}
+  .menu[aria-expanded="true"] .burger i{background:#071f3d}
+  .links{flex-direction:row;flex-wrap:wrap;gap:2px;padding:10px;border-radius:20px;top:calc(100% + 8px);max-height:calc(100svh - 96px)}
+  .links>a:not(.btn){width:100%;min-height:48px;padding:6px 10px 6px 7px;gap:12px;justify-content:flex-start;font-size:16px;font-weight:800;line-height:1.2;border-radius:13px;color:#16324f}
+  .links>a:not(.btn):active{background:#f0e7d6}
+  .nav-ico{display:grid;place-items:center;width:34px;height:34px;flex:none;border-radius:10px;background:#e8f2ef;color:#1791a8}
+  .nav-ico svg{width:19px;height:19px}
+  .nav-label{flex:1}
+  .links>a:not(.btn)::after{content:"›";font-size:22px;line-height:1;font-weight:700;color:#b7c3cf}
+  .links>a.active{background:#0d3468;color:#fff;box-shadow:0 8px 18px rgba(13,52,104,.28)}
+  .links>a.active .nav-ico{background:rgba(201,162,75,.22);color:#e8c97a}
+  .links>a.active::after{content:"›";color:#e8c97a}
+  .links .btn{flex:1 1 0;margin:8px 0 0;min-height:48px;padding:0 10px;font-size:15px;border-radius:13px;gap:7px}
+  .links .nav-call{margin-right:4px}
+  .links .nav-wa{margin-left:4px}
+  .menu-foot{display:block;width:100%;margin:8px 0 2px;text-align:center;font-size:12px;font-weight:800;letter-spacing:.04em;color:#7a8a99}
+  .links.open>a:not(.btn),.links.open>.btn{animation:menuIn .32s cubic-bezier(.2,.8,.25,1) both}
+  .links.open>a:nth-child(2){animation-delay:.03s}.links.open>a:nth-child(3){animation-delay:.06s}
+  .links.open>a:nth-child(4){animation-delay:.09s}.links.open>a:nth-child(5){animation-delay:.12s}
+  .links.open>.btn{animation-delay:.15s}
+  @keyframes menuIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+}
+@media(prefers-reduced-motion:reduce){.links.open>a{animation:none!important}}

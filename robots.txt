@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://anvish-tours.vercel.app/sitemap.xml

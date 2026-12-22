@@ -29,3 +29,7 @@ const io2=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.
 document.querySelectorAll('.reveal-l,.reveal-r,.reveal-z').forEach(el=>io2.observe(el));
 
 setTimeout(()=>document.querySelectorAll("h1,h2,.reveal,.reveal-l,.reveal-r,.reveal-z").forEach(e=>{const r=e.getBoundingClientRect();if(r.top<innerHeight)e.classList.add("in")}),1200);
+
+// v5: hide sticky bar when footer is in view so it never covers footer buttons
+const stickyBar=document.querySelector('.sticky'),footEl=document.querySelector('footer');
+if(stickyBar&&footEl)new IntersectionObserver(es=>es.forEach(e=>stickyBar.classList.toggle('hide',e.isIntersecting)),{threshold:.06}).observe(footEl);

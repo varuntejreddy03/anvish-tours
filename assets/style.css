@@ -284,3 +284,31 @@ header.scrolled .brand img{width:48px;height:36px}
 /* v10 hero visibility fix: text visible by default, animation is enhancement only */
 .force-visible,.force-visible *{opacity:1!important;visibility:visible!important;transform:none!important}
 @media(max-width:860px){.hero-photo .hero-grid{min-height:auto;padding:104px 0 44px}.hero-photo h1{font-size:44px}}
+
+/* v11 consistent spacing rhythm: no double section padding / empty bands */
+section{padding:64px 0}
+section:not(.dark)+section:not(.dark){padding-top:12px}
+.marquee+section{padding-top:56px}
+.sec-head{margin-bottom:30px}
+.sec-head .kicker{margin:0 0 10px}
+.sec-head p{margin:14px 0 0}
+.grid,.grid2,.gallery{gap:18px}
+.split{gap:40px}
+.cta{padding:44px}
+footer{padding:52px 0 32px}
+.page-hero{padding-top:132px;padding-bottom:24px}
+.page-hero+section{padding-top:36px}
+@media(max-width:860px){
+  section{padding:44px 0}
+  section:not(.dark)+section:not(.dark){padding-top:8px}
+  .marquee+section{padding-top:40px}
+  .sec-head{margin-bottom:22px}
+  .grid,.grid2,.gallery{gap:14px}
+  .split{gap:24px}
+  .card{padding:22px}
+  .cta{padding:28px 22px}
+  .page-hero{padding-top:104px;padding-bottom:16px}
+  .page-hero+section{padding-top:28px}
+  footer{padding:40px 0 28px}
+  footer .cols{gap:26px}
+}

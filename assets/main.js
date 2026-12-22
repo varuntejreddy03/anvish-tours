@@ -1,5 +1,4 @@
 const menu=document.querySelector('.menu'),links=document.querySelector('.links');
-menu?.addEventListener('click',()=>links.classList.toggle('open'));
 const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 const rec=document.getElementById('rec'),wa=document.getElementById('seat-wa');
@@ -33,3 +32,10 @@ setTimeout(()=>document.querySelectorAll("h1,h2,.reveal,.reveal-l,.reveal-r,.rev
 // v5: hide sticky bar when footer is in view so it never covers footer buttons
 const stickyBar=document.querySelector('.sticky'),footEl=document.querySelector('footer');
 if(stickyBar&&footEl)new IntersectionObserver(es=>es.forEach(e=>stickyBar.classList.toggle('hide',e.isIntersecting)),{threshold:.06}).observe(footEl);
+
+// v8: accessible mobile menu — label/aria, close on link, Esc and outside tap
+const setMenu=open=>{links?.classList.toggle('open',open);menu?.setAttribute('aria-expanded',open);menu?.setAttribute('aria-label',open?'Close menu':'Open menu');const l=menu?.querySelector('.menu-label');if(l)l.textContent=open?'Close':'Menu'};
+menu?.addEventListener('click',e=>{e.stopPropagation();setMenu(!links.classList.contains('open'))});
+links?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+document.addEventListener('click',e=>{if(links?.classList.contains('open')&&!e.target.closest('header'))setMenu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});

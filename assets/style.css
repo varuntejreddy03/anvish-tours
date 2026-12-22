@@ -353,3 +353,68 @@ footer{padding:52px 0 32px}
   @keyframes menuIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 }
 @media(prefers-reduced-motion:reduce){.links.open>a{animation:none!important}}
+
+/* v14 client update: WhatsApp office number + one-page homepage flow */
+.onepage-nav{position:sticky;top:82px;z-index:40;background:rgba(7,31,61,.94);backdrop-filter:blur(14px);color:#fff}
+.onepage-nav-in{display:flex;align-items:center;gap:8px;overflow-x:auto;padding:10px 0;scrollbar-width:none}
+.onepage-nav-in::-webkit-scrollbar{display:none}
+.onepage-nav span{font-weight:900;color:#e8c97a;white-space:nowrap;margin-right:4px}
+.onepage-nav a{white-space:nowrap;text-decoration:none;font-weight:800;padding:8px 14px;border:1px solid rgba(255,255,255,.28);border-radius:999px}
+.onepage-nav a:hover{background:#fff;color:#071f3d}
+.onepage.alt{background:#f3ecdf}
+.story-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:34px;align-items:center}
+.story-photo{position:relative;margin:0;border-radius:30px;overflow:hidden;min-height:480px;box-shadow:0 30px 70px rgba(7,31,61,.22)}
+.story-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.08)}
+.story-photo figcaption{position:absolute;left:16px;bottom:16px;background:rgba(4,20,38,.8);color:#fff;font-weight:900;font-size:13px;padding:8px 14px;border-radius:999px}
+.story-copy h3{font-size:clamp(34px,4vw,52px);color:#071f3d;margin:8px 0 14px}
+.story-copy p{color:#44586e;font-size:18px}
+.check-list{list-style:none;padding:0;margin:22px 0;display:grid;gap:12px;font-weight:800;color:#16324f}
+.check-list li{background:#fff;border:1px solid #e3d9c6;border-radius:14px;padding:13px 16px}
+.check-list li::before{content:"✓ ";color:#1791a8;font-weight:900}
+.vehicle-showcase{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.show-card{background:#fff;border:1px solid #e3d9c6;border-radius:24px;overflow:hidden;box-shadow:0 16px 40px rgba(7,31,61,.08)}
+.show-card img{width:100%;height:210px;object-fit:cover;display:block}
+.show-card>div{padding:18px;display:grid;gap:5px;justify-items:start}
+.show-card b{font-family:"Bricolage Grotesque",Nunito,sans-serif;font-size:30px;color:#0d3468;line-height:1}
+.show-card span{color:#44586e;font-weight:700;margin-bottom:8px}
+.center-btn{text-align:center;margin:28px 0 0}
+.photo-band{position:relative;padding:0;min-height:560px;display:flex;align-items:center;overflow:hidden;color:#fff;isolation:isolate}
+.photo-band>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.photo-band-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(4,20,38,.88),rgba(7,31,61,.55) 55%,rgba(7,31,61,.16))}
+.photo-band-in{padding:84px 0}
+.photo-band .kicker{color:#e8c97a}
+.photo-band h2{font-size:clamp(46px,7vw,84px);margin:10px 0 16px}
+.photo-band p{font-size:19px;color:#e9f1ee;max-width:560px}
+.photo-band-in>span{font-size:12px;font-weight:800;opacity:.85}
+.contact-one-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
+.contact-one-card{background:#fff;border:1px solid #e3d9c6;border-radius:28px;overflow:hidden}
+.contact-one-card>img{width:100%;height:230px;object-fit:cover;display:block}
+.contact-one-card>div{padding:26px}
+.contact-one-card h3{font-size:32px;color:#071f3d}
+.contact-one-card p{color:#44586e}
+.contact-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}
+.contact-actions .btn{width:100%;padding:0 10px;font-size:14px;white-space:nowrap}
+.address-line{font-weight:800;color:#16324f!important}
+.map-card{border-radius:28px;overflow:hidden;border:1px solid #e3d9c6;min-height:460px}
+.map-card .map{height:100%;min-height:460px;border-radius:0}
+@media(max-width:860px){
+ .onepage-nav{top:74px}
+ .onepage-nav span{display:none}
+ .story-grid,.contact-one-grid{grid-template-columns:1fr}
+ .story-photo{min-height:330px}
+ .vehicle-showcase{grid-template-columns:1fr 1fr;gap:12px}
+ .show-card img{height:130px}
+ .show-card>div{padding:14px}
+ .show-card b{font-size:23px}
+ .show-card span{font-size:14px}
+ .photo-band{min-height:500px}
+ .photo-band-in{padding:64px 0}
+ .contact-actions{grid-template-columns:1fr}
+ .map-card,.map-card .map{min-height:340px}
+}
+@media(max-width:420px){.vehicle-showcase{grid-template-columns:1fr}.show-card img{height:180px}}
+/* v14 fix: one-page strip static, anchors clear floating nav */
+.onepage-nav{position:static}
+html{scroll-padding-top:104px}
+@media(max-width:860px){html{scroll-padding-top:92px}}
+@media(prefers-reduced-motion:reduce){.reveal.pre,.reveal-l.pre,.reveal-r.pre,.reveal-z.pre,h1.pre .word>span,h2.pre .word>span{opacity:1!important;transform:none!important}}

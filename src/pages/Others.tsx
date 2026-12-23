@@ -165,7 +165,7 @@ const rows = credits.split('\n').filter((l) => l.startsWith('| ') && l.includes(
 
 export const Credits = () => (
   <>
-    <Title h1="Photo credits">Real photographs from Pexels under the Pexels License, resized and cropped.</Title>
+    <Title h1="Photo credits">Real photographs from Pexels and Unsplash under their licences, resized and cropped.</Title>
     <section className="section">
       <ul className="wrap credits">
         {rows.map(([place, file, author, licence]) => (

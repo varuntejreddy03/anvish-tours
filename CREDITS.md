@@ -1,6 +1,6 @@
 # Photo credits
 
-Real photographs from Pexels, used under the Pexels License (free for commercial use, attribution not required — credited here anyway). Resized and cropped.
+Real photographs from Pexels and Unsplash, used under the Pexels License and Unsplash License (free for commercial use, attribution not required — credited here anyway). Resized and cropped.
 
 | Place | Photograph | Photographer | Licence |
 |---|---|---|---|
@@ -48,10 +48,6 @@ Real photographs from Pexels, used under the Pexels License (free for commercial
 | visit | [Pexels photo 28550375](https://www.pexels.com/photo/28550375/) | Pexels contributor | Pexels License |
 | Madikeri, Coorg | [Pexels photo 33046721](https://www.pexels.com/photo/33046721/) | Pexels contributor | Pexels License |
 | Madikeri hills | [Pexels photo 33543131](https://www.pexels.com/photo/33543131/) | Pexels contributor | Pexels License |
-| Hampi sunrise slide | [Pexels photo 37626186](https://www.pexels.com/photo/37626186/) | Pexels contributor | Pexels License |
-| Waterfall slide | [Pexels photo 26974673](https://www.pexels.com/photo/26974673/) | Pexels contributor | Pexels License |
-| Goa coast slide | [Pexels photo 28550378](https://www.pexels.com/photo/28550378/) | Pexels contributor | Pexels License |
-| Tea garden slide | [Pexels photo 39399048](https://www.pexels.com/photo/39399048/) | Pexels contributor | Pexels License |
 | Hampi ruins hero | [Pexels photo 37626188](https://www.pexels.com/photo/37626188/) | Pexels contributor | Pexels License |
 | Hill road hero | [Pexels photo 33813003](https://www.pexels.com/photo/33813003/) | Pexels contributor | Pexels License |
 | Group at sunset | [Pexels photo 28550379](https://www.pexels.com/photo/28550379/) | Pexels contributor | Pexels License |
@@ -61,3 +57,7 @@ Real photographs from Pexels, used under the Pexels License (free for commercial
 | Hillside town | [Pexels photo 39399047](https://www.pexels.com/photo/39399047/) | Pexels contributor | Pexels License |
 | City road sunset | [Pexels photo 35464626](https://www.pexels.com/photo/35464626/) | Pexels contributor | Pexels License |
 | Sandy beach | [Pexels photo 28550377](https://www.pexels.com/photo/28550377/) | Pexels contributor | Pexels License |
+| Alappuzha houseboat hero | [Unsplash photo by Abhishek Prasad](https://unsplash.com/@whatsabhidoing) | Abhishek Prasad | Unsplash License |
+| Palolem Beach sunset hero | [Unsplash photo by Rohit Sardar](https://images.unsplash.com/photo-1713776912698-52b67d0de0f7) | Rohit Sardar | Unsplash License |
+| Mysore Palace night hero | [Unsplash photo by Mahendra Chowdary](https://unsplash.com/@mahendrachowdary) | Mahendra Chowdary | Unsplash License |
+| Munnar tea gardens hero | [Unsplash photo by Antony Palathinkal](https://unsplash.com/@antony_palathinkal) | Antony Palathinkal | Unsplash License |

@@ -48,8 +48,8 @@ input, select, textarea { width: 100%; min-height: 48px; padding: 10px 12px; bor
 .hero.tall h1 { max-width: 14ch; font-size: clamp(3.4rem, min(10vw, 17svh), 9.5rem); }
 .hero p { font-size: 1.2rem; max-width: 44ch; margin: 0; animation: up .8s .5s both; }
 .hero a { color: var(--white); }
-.word { display: inline-block; overflow: hidden; vertical-align: bottom; padding: 0 .08em .14em 0; margin-bottom: -.14em; }
-.word > span { display: inline-block; animation: word .9s calc(var(--i) * 90ms) cubic-bezier(.16, 1, .3, 1) both; }
+.word { display: inline-block; overflow: hidden; vertical-align: bottom; padding: 0 .1em .24em 0; margin-bottom: -.24em; }
+.word > span { display: inline-block; animation: word .7s calc(var(--i) * 60ms) cubic-bezier(.16, 1, .3, 1) both; }
 @keyframes word { from { translate: 0 110%; } }
 @keyframes up { from { opacity: 0; translate: 0 20px; } }
 @keyframes drift { from { scale: 1.12; } to { scale: 1; } }
@@ -339,3 +339,34 @@ ul.wrap.cards { margin-top: 0; }
   .tour-photo img { aspect-ratio: 16/10; }
   .tour-actions .btn { flex: 1; justify-content: space-between; }
 }
+
+/* ---------- loading, hero and text motion ---------- */
+body::before { content:''; position:fixed; z-index:60; inset:0 auto auto 0; height:3px; width:100%; transform-origin:left; background:var(--accent); animation:loadbar .9s cubic-bezier(.16,1,.3,1) both; pointer-events:none; }
+@keyframes loadbar { from { scale:0 1; } 70% { scale:.82 1; opacity:1; } to { scale:1 1; opacity:0; } }
+.tour-photo,.card,.people li { background:linear-gradient(100deg,var(--tint) 40%,#fff 50%,var(--tint) 60%); background-size:200% 100%; animation:shimmer 1.4s linear infinite; }
+@keyframes shimmer { to { background-position:-200% 0; } }
+.tour-photo img,.card img,.people img,.backdrop { animation:img-in .9s cubic-bezier(.16,1,.3,1) both; }
+@keyframes img-in { from { opacity:0; scale:1.05; } to { opacity:1; scale:1; } }
+.hero.slides figure img { animation:hero-drift 24s calc(var(--n) * 6s) ease-in-out infinite alternate; }
+.hero.slides figure:nth-child(even) img { animation-name:hero-drift-r; }
+@keyframes hero-drift { from { scale:1.14; translate:-1.5% 0; } to { scale:1.02; translate:1.5% -1%; } }
+@keyframes hero-drift-r { from { scale:1.14; translate:1.5% -1%; } to { scale:1.02; translate:-1.5% 0; } }
+.hero figcaption { animation:caption-in 1s .4s cubic-bezier(.16,1,.3,1) both; }
+@keyframes caption-in { from { opacity:0; translate:0 18px; letter-spacing:.08em; } }
+.hero::before { content:''; position:absolute; z-index:2; left:0; bottom:0; height:3px; width:100%; transform-origin:left; background:var(--accent); animation:hero-progress 6s linear infinite; }
+.hero:not(.slides)::before { animation:none; scale:0 1; }
+.hero.paused::before { animation-play-state:paused; }
+@keyframes hero-progress { from { scale:0 1; } to { scale:1 1; } }
+.hero h1 em { color:var(--accent); }
+.nav > a,.footer a:not(.btn) { position:relative; }
+.card-text b,.tour h2,.services dt { transition:translate .35s cubic-bezier(.16,1,.3,1),color .25s; }
+.card:hover .card-text b,.tour:hover h2 { translate:6px 0; }
+.btn { overflow:hidden; }
+.btn::before { content:''; position:absolute; inset:0; background:rgb(255 255 255/.22); translate:-101% 0; transition:translate .45s cubic-bezier(.16,1,.3,1); pointer-events:none; }
+.btn:hover::before { translate:0 0; }
+/* button icon circles: perfectly centred */
+.btn svg,.bar a svg,.round svg { display:block; flex:none; margin:0; align-self:center; }
+.btn svg { box-sizing:border-box; }
+.btn:not(:has(svg))::after { display:grid; place-items:center; align-self:center; line-height:1; }
+.bar a { line-height:1; }
+@media (prefers-reduced-motion: reduce) { body::before,.hero::before { display:none; } .tour-photo,.card,.people li { animation:none; } }

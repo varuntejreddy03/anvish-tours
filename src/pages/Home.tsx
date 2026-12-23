@@ -13,10 +13,10 @@ import { Visit } from './Others';
 const featured = [48, 20, 34, 29, 54, 35, 39, 59].map((no) => tours.find((t) => t.no === no)!);
 
 const slides = [
-  { img: 'home', alt: 'Virupaksha temple and ruins at Hampi', place: 'Hampi' },
-  { img: 'tours', alt: 'Abbey Falls', place: 'Coorg' },
-  { img: 'kerala', alt: 'Houseboat on the Alappuzha backwaters', place: 'Alleppey' },
-  { img: 'about', alt: 'Courtyard of Mysuru Palace', place: 'Mysuru' },
+  { img: 'slide-hampi', alt: 'Sunrise over a temple and tree at Hampi', place: 'Hampi' },
+  { img: 'slide-falls', alt: 'Waterfall in green forest', place: 'Waterfalls' },
+  { img: 'slide-goa', alt: 'Goa beach and coastline from above', place: 'Goa' },
+  { img: 'slide-tea', alt: 'Tea garden worker in the Nilgiri hills', place: 'Ooty' },
 ];
 
 export default function Home() {

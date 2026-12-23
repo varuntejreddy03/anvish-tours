@@ -26,7 +26,7 @@ export default function Packages() {
 
   return (
     <>
-      <Hero slides={[{ img: 'tours', alt: 'Abbey Falls, Coorg', place: 'Coorg' }]} title={`${tours.length} tours from`} accent="Bengaluru">
+      <Hero slides={[{ img: 'packages', alt: 'Ancient stone ruins at Hampi', place: 'Hampi' }]} title={`${tours.length} tours from`} accent="Bengaluru">
         Prices on request.<br /><a className="btn" href="#custom">Plan your own route</a>
       </Hero>
 

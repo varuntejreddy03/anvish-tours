@@ -29,19 +29,19 @@ export const Visit = () => (
 );
 
 const Title = ({ h1, children }: { h1: string; children: React.ReactNode }) => (
-  <section className="title"><div className="wrap"><h1>{h1}</h1><p>{children}</p></div></section>
+  <section className="title" data-reveal><div className="wrap"><h1>{h1}</h1><p>{children}</p></div></section>
 );
 
 const travellers = [
-  ['family', 'Families', 'Courtyard of Mysuru Palace', 'a family trip'],
-  ['school', 'Schools', 'Bamboo grove in Cubbon Park', 'a school trip'],
-  ['corporate', 'Companies', 'Bengaluru city towers', 'a corporate outing'],
-  ['goa-dandeli', 'Friends and communities', 'People walking on a Goa beach', 'a group trip'],
+  ['people-family', 'Families', 'River and green hills', 'a family trip'],
+  ['people-school', 'Schools', 'Colourful hillside town', 'a school trip'],
+  ['people-company', 'Companies', 'City road at sunset', 'a corporate outing'],
+  ['people-friends', 'Friends and communities', 'Sandy beach and sea', 'a group trip'],
 ];
 
 export const About = () => (
   <>
-    <Hero slides={[{ img: 'about', alt: 'Courtyard of Mysuru Palace', place: 'Mysuru' }]} title="A tour office in" accent="Banashankari" />
+    <Hero slides={[{ img: 'about-road', alt: 'Road through green hills under blue sky', place: 'Karnataka' }]} title="A tour office in" accent="Banashankari" />
     <section className="has-bg section">
 <Backdrop img="intro" />
       <p className="wrap statement" data-words>{site.name} arranges tours for individuals, families, schools, companies and large groups, in vehicles from 5 to 60 seats.</p>
@@ -148,7 +148,7 @@ export const Contact = () => (
         <div className="find">
           <h2 data-split>Find the <em>office</em></h2>
           <address>{address}</address>
-          <div className="actions">
+          <div className="actions" data-reveal>
             <a className="btn" href={directions} target="_blank" rel="noopener">Get directions</a>
             <a className="btn ghost" href={site.instagram} target="_blank" rel="noopener">Instagram</a>
           </div>

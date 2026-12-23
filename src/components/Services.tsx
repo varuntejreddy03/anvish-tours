@@ -1,7 +1,7 @@
 import { Backdrop } from './Backdrop';
 import { services } from '../data/site';
 
-const photos = ['family', 'corporate', 'school', 'goa-dandeli', 'kodaikanal', 'international'];
+const photos = ['family', 'corporate', 'school', 'svc-group', 'svc-tea', 'svc-dubai'];
 
 export const Services = () => (
   <section className="has-bg section dark">

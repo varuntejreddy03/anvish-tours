@@ -31,6 +31,17 @@ export function startMotion() {
       });
     });
 
+    // body copy and buttons rise once, never hidden before JS runs
+    gsap.utils.toArray<HTMLElement>('[data-reveal]').forEach((el) => {
+      gsap.from(el, { y: 28, opacity: 0, duration: 0.8, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 88%', once: true } });
+    });
+
+    // hero photo drifts slower than the page; headline lifts gently away
+    gsap.utils.toArray<HTMLElement>('.hero').forEach((hero) => {
+      gsap.to(hero.querySelectorAll('figure img'), { yPercent: 10, ease: 'none', scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: true } });
+      gsap.to(hero.querySelector('.hero-text'), { y: -36, opacity: 0.25, ease: 'none', scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom 35%', scrub: true } });
+    });
+
     gsap.utils.toArray<HTMLElement>('[data-stagger]').forEach((el) => {
       gsap.from(el.children, { y: 40, opacity: 0, duration: 0.7, ease: 'power3.out', stagger: 0.07, scrollTrigger: { trigger: el, start: 'top 85%', once: true } });
     });

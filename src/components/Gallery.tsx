@@ -17,7 +17,7 @@ const groups = [
 ] as const;
 
 export const Gallery = () => (
-  <section className="has-bg section gallery">
+  <section className="has-bg section gallery" id="gallery">
     <Backdrop img="people" />
     <div className="wrap">
       <h2 data-split>Our groups <em>on tour</em></h2>

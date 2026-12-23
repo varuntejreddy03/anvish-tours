@@ -140,7 +140,6 @@ details[open] summary svg { rotate: 180deg; }
 .hint { margin: 0; font-size: .9rem; color: var(--muted); }
 .add { justify-self: start; grid-column: 1 / -1; }
 .map { width: 100%; min-height: 360px; height: 100%; border: 0; border-radius: var(--radius); background: var(--tint); }
-.credits { columns: 2 340px; padding-left: 20px; overflow-wrap: anywhere; }
 
 .closing { position: relative; overflow: hidden; isolation: isolate; display: grid; align-items: end; min-height: 520px; padding-block: 64px; color: var(--white); background: var(--deep); }
 .closing > img { position: absolute; left: 0; top: -10%; width: 100%; height: 120%; object-fit: cover; z-index: -2; }
@@ -188,7 +187,6 @@ details[open] summary svg { rotate: 180deg; }
 .destinations .btn { margin-top: auto; }
 @media (max-width: 960px) { .destinations { grid-template-columns: repeat(2, minmax(0, 1fr)); } .destinations li, .destinations li:nth-child(4) { grid-column: auto; } .destinations li:last-child { grid-column: 1 / -1; } }
 .faq summary { min-height: 60px; font-size: 1.1rem; }
-.credits li { margin-bottom: 14px; }
 
 /* ---------- floating menu bar ---------- */
 .header { position: fixed; z-index: 30; inset: 12px 0 auto 0; pointer-events: none; }

@@ -49,6 +49,5 @@ export const pages: Record<string, { title: string; description: string }> = {
   '/international/': { title: t('International packages'), description: 'Dubai, Sri Lanka, Andaman & Nicobar, Lakshadweep and Thailand trip enquiries from Bengaluru for individuals, families, groups and corporate teams.' },
   '/about/': { title: t('About us'), description: 'Anvish Tours & Travels, Banashankari 3rd Stage, Bengaluru. Package, school, corporate and group tours.' },
   '/contact/': { title: t('Contact'), description: `Call, WhatsApp or visit ${site.name}. ${address}. Open 24 hours.` },
-  '/credits/': { title: t('Photo credits'), description: 'Credits and licences for the photographs on this site.' },
   '/404/': { title: t('Page not found'), description: 'This page does not exist.' },
 };

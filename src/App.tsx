@@ -3,9 +3,9 @@ import { startMotion } from './motion';
 import { Footer, Header, MobileBar } from './components/Layout';
 import Home from './pages/Home';
 import Packages from './pages/Packages';
-import { About, Contact, Credits, International, NotFound } from './pages/Others';
+import { About, Contact, International, NotFound } from './pages/Others';
 
-const routes = { '/': Home, '/packages/': Packages, '/international/': International, '/about/': About, '/contact/': Contact, '/credits/': Credits };
+const routes = { '/': Home, '/packages/': Packages, '/international/': International, '/about/': About, '/contact/': Contact };
 
 export default function App({ path }: { path: string }) {
   const key = path.replace(/\/?$/, '/') as keyof typeof routes;

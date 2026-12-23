@@ -7,7 +7,6 @@ import { Enquiry, International as InternationalForm } from '../components/Forms
 import { Hero } from '../components/Hero';
 import { Services } from '../components/Services';
 import { address, mapQuery, seatSizes, site, wa } from '../data/site';
-import credits from '../../CREDITS.md?raw';
 import { Steps } from './Home';
 
 const directions = site.locationUrl;
@@ -158,22 +157,6 @@ export const Contact = () => (
       </div>
     </section>
     <Faq />
-  </>
-);
-
-// Table rows of CREDITS.md: place, [file](url), photographer, licence.
-const rows = credits.split('\n').filter((l) => l.startsWith('| ') && l.includes('](http')).map((l) => l.split('|').slice(1, -1).map((c) => c.trim()));
-
-export const Credits = () => (
-  <>
-    <Title h1="Photo credits">Real photographs from Pexels and Unsplash under their licences, resized and cropped.</Title>
-    <section className="section">
-      <ul className="wrap credits">
-        {rows.map(([place, file, author, licence]) => (
-          <li key={place}><b>{place}</b>: {author}, {licence} <a className="btn ghost small" href={file.slice(file.indexOf('](') + 2, -1)}>View photo</a></li>
-        ))}
-      </ul>
-    </section>
   </>
 );
 

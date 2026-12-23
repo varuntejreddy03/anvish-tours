@@ -9,7 +9,7 @@ Vite + React + TypeScript. Every page is prerendered to real HTML.
 
 - Business facts (phones, address, services, seat sizes, page titles): `src/data/site.ts`
 - Tours and itineraries: `src/data/tours.ts`
-- Photos: `public/assets/images/real/` (add the credit to `CREDITS.md`, which builds `/credits/`)
+- Photos: `public/assets/images/real/` (sources recorded in `CREDITS.md`)
 - Deploy: Vercel, output `dist/` (`vercel.json` sets the Vite preset)
 
 Scripts call tools through `node` because an `&` in the folder path breaks npm's Windows shims.

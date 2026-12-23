@@ -67,7 +67,6 @@ export function Footer() {
       </div>
       <div className="wrap footer-legal">
         <span>© {site.name}. Website by StaffArc.</span>
-        <a href="/credits/">Photo credits</a>
       </div>
     </footer>
   );

@@ -8,7 +8,6 @@ Real photographs from Wikimedia Commons.
 | Alappuzha | [Alappuzha_Boat_Beauty_W.jpg](https://commons.wikimedia.org/wiki/File:Alappuzha_Boat_Beauty_W.jpg) | Augustus Binu/ facebook | CC BY-SA 3.0 |
 | Kovalam | [Kovalam_beach_trivandrum_kerala.jpg](https://commons.wikimedia.org/wiki/File:Kovalam_beach_trivandrum_kerala.jpg) | Georgeumartin | CC BY-SA 4.0 |
 | Coonoor | [Coonoor.JPG](https://commons.wikimedia.org/wiki/File:Coonoor.JPG) | Robinder Uppal | CC BY-SA 3.0 |
-| Chikmagalur | [Chikmagalur,_India._(7793316622).jpg](https://commons.wikimedia.org/wiki/File:Chikmagalur,_India._(7793316622).jpg) | Prof. Mohamed Shareef from Mysore | CC BY-SA 2.0 |
 | Charmadi Ghat | [Charmadi_Ghat_Road.jpg](https://commons.wikimedia.org/wiki/File:Charmadi_Ghat_Road.jpg) | Vikramkkl | CC BY-SA 4.0 |
 | Abbey Falls | [Abbey_Falls_New.jpg](https://commons.wikimedia.org/wiki/File:Abbey_Falls_New.jpg) | Santhoshkumar Sugumar | CC BY-SA 4.0 |
 | Namdroling Monastery | [Namrodoling_Monastery_Bylakuppe2.jpg](https://commons.wikimedia.org/wiki/File:Namrodoling_Monastery_Bylakuppe2.jpg) | Vinayaraj | CC BY-SA 3.0 |
@@ -28,7 +27,4 @@ Real photographs from Wikimedia Commons.
 | Cubbon Park | [Cubbon Park - Bamboo green..JPG](https://commons.wikimedia.org/wiki/File:Cubbon_Park_-_Bamboo_green..JPG) | Nvvchar | CC BY-SA 3.0 |
 | Ajanta Caves | [Ajanta_(63).jpg](https://commons.wikimedia.org/wiki/File:Ajanta_(63).jpg) | No machine-readable author provided. Soman assumed (based on copyright claims). | CC BY 2.5 |
 | Sringeri Sharada Peetham | [Vidyashankara_Temple_at_Shringeri.jpg](https://commons.wikimedia.org/wiki/File:Vidyashankara_Temple_at_Shringeri.jpg) | Calvinkrishy | CC BY-SA 2.5 |
-| Toyota Innova | [Toyota_Innova_Zenix_2.0_V_(III)_–_f_22032025.jpg](https://commons.wikimedia.org/wiki/File:Toyota_Innova_Zenix_2.0_V_(III)_%E2%80%93_f_22032025.jpg) | © M 93 | CC BY-SA 3.0 de |
-| Karnataka State Road Transport Corporation | [Ambaari Utsav bus in Bejai bus stand.jpg](https://commons.wikimedia.org/wiki/File:Ambaari_Utsav_bus_in_Bejai_bus_stand.jpg) | Shaymmm | CC BY-SA 4.0 |
-| Force Traveller | [Force Traveller, Leh-Manali Highway.jpg](https://commons.wikimedia.org/wiki/File:Force_Traveller,_Leh-Manali_Highway.jpg) | Yann Forget | CC BY-SA 3.0 |
 | Gol Gumbaz | [Gol_Gumbaz_-4,_Bijapur,_Karnataka.jpg](https://commons.wikimedia.org/wiki/File:Gol_Gumbaz_-4,_Bijapur,_Karnataka.jpg) | Mukul Banerjee | CC BY-SA 3.0 |

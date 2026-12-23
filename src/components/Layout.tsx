@@ -50,7 +50,7 @@ export function Footer() {
         </div>
         <nav aria-label="Footer">
           <h2>Explore</h2>
-          <ul><li><a href="/">Home</a></li>{nav.map(([href, label]) => <li key={href}><a href={href}>{label}</a></li>)}</ul>
+          <ul>{nav.map(([href, label]) => <li key={href}><a href={href}>{label}</a></li>)}</ul>
         </nav>
         <nav aria-label="Tours by region">
           <h2>Tours</h2>

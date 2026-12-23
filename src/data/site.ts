@@ -26,7 +26,7 @@ export const services = [
   ['International packages', 'Trips outside India for individuals, families and teams.'],
 ] as const;
 
-export const nav = [['/packages/', 'Tours'], ['/international/', 'International'], ['/about/', 'About'], ['/contact/', 'Contact']] as const;
+export const nav = [['/', 'Home'], ['/packages/', 'Tours'], ['/international/', 'International'], ['/about/', 'About'], ['/contact/', 'Contact']] as const;
 
 const t = (page: string) => `${page} | ${site.name} Bengaluru`;
 export const pages: Record<string, { title: string; description: string }> = {

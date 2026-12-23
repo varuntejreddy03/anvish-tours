@@ -3,6 +3,11 @@ export const site = {
   name: 'Anvish Tours & Travels',
   phone: { display: '90716 56655', tel: '+919071656655' },
   office: { display: '90716 56656', tel: '+919071656656', wa: '919071656656' },
+  extraPhones: [
+    { display: '81479 67210', tel: '+918147967210' },
+    { display: '83102 70198', tel: '+918310270198' },
+  ],
+  locationUrl: 'https://share.google/1rYBj5b6f1IDIA2wA',
   email: 'anvishtours@gmail.com',
   instagram: 'https://www.instagram.com/_anvish_tours_official_/',
   street: 'No 42, Vinayaka Sadana, Ittmadu Main Road, Opposite Gayathri Clinic, Banashankari 3rd Stage',

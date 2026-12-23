@@ -57,9 +57,11 @@ export function Footer() {
           <h2>Contact</h2>
           <ul>
             <li><a href={`tel:${site.phone.tel}`}>Call {site.phone.display}</a></li>
+            {site.extraPhones.map((p) => <li key={p.tel}><a href={`tel:${p.tel}`}>Phone {p.display}</a></li>)}
             <li><a href={wa()}>WhatsApp {site.office.display}</a></li>
             <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
             <li><a href={site.instagram} target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href={site.locationUrl} target="_blank" rel="noopener">Office location</a></li>
           </ul>
         </div>
       </div>

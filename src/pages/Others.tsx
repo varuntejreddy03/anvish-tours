@@ -10,7 +10,7 @@ import { address, mapQuery, seatSizes, site, wa } from '../data/site';
 import credits from '../../CREDITS.md?raw';
 import { Steps } from './Home';
 
-const directions = `https://www.google.com/maps/search/?api=1&query=${mapQuery}`;
+const directions = site.locationUrl;
 
 export const Visit = () => (
   <section className="has-bg section">
@@ -121,6 +121,7 @@ export const International = () => (
 
 const contacts = [
   [Phone, 'Call', site.phone.display, `tel:${site.phone.tel}`, 'Call now'],
+  ...site.extraPhones.map((p) => [Phone, 'Phone', p.display, `tel:${p.tel}`, 'Call now'] as const),
   [MessageCircle, 'WhatsApp', site.office.display, wa(), 'Open chat'],
   [Mail, 'Email', site.email, `mailto:${site.email}`, 'Write to us'],
 ] as const;
@@ -134,7 +135,7 @@ export const Contact = () => (
 <Backdrop img="contacts" />
       <ul className="wrap cards" data-stagger>
         {contacts.map(([Icon, label, value, href, action]) => (
-          <li key={label}><Icon size={28} aria-hidden /><h2>{label}</h2><p>{value}</p><a className="btn small ghost" href={href}>{action}</a></li>
+          <li key={`${label}-${value}`}><Icon size={28} aria-hidden /><h2>{label}</h2><p>{value}</p><a className="btn small ghost" href={href}>{action}</a></li>
         ))}
       </ul>
     </section>

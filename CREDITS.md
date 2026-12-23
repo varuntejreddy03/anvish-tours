@@ -1,30 +1,50 @@
 # Photo credits
 
-Real photographs from Wikimedia Commons.
+Real photographs from Pexels, used under the Pexels License (free for commercial use, attribution not required — credited here anyway). Resized and cropped.
 
 | Place | Photograph | Photographer | Licence |
 |---|---|---|---|
-| Vidhana Soudha | [Lighting_of_Vidhana_Soudha.jpg](https://commons.wikimedia.org/wiki/File:Lighting_of_Vidhana_Soudha.jpg) | Yashaswi.jayakumar | CC BY-SA 4.0 |
-| Alappuzha | [Alappuzha_Boat_Beauty_W.jpg](https://commons.wikimedia.org/wiki/File:Alappuzha_Boat_Beauty_W.jpg) | Augustus Binu/ facebook | CC BY-SA 3.0 |
-| Kovalam | [Kovalam_beach_trivandrum_kerala.jpg](https://commons.wikimedia.org/wiki/File:Kovalam_beach_trivandrum_kerala.jpg) | Georgeumartin | CC BY-SA 4.0 |
-| Coonoor | [Coonoor.JPG](https://commons.wikimedia.org/wiki/File:Coonoor.JPG) | Robinder Uppal | CC BY-SA 3.0 |
-| Charmadi Ghat | [Charmadi_Ghat_Road.jpg](https://commons.wikimedia.org/wiki/File:Charmadi_Ghat_Road.jpg) | Vikramkkl | CC BY-SA 4.0 |
-| Abbey Falls | [Abbey_Falls_New.jpg](https://commons.wikimedia.org/wiki/File:Abbey_Falls_New.jpg) | Santhoshkumar Sugumar | CC BY-SA 4.0 |
-| Namdroling Monastery | [Namrodoling_Monastery_Bylakuppe2.jpg](https://commons.wikimedia.org/wiki/File:Namrodoling_Monastery_Bylakuppe2.jpg) | Vinayaraj | CC BY-SA 3.0 |
-| Bengaluru | [UB_City_towers,_Bangalore_(2025).jpg](https://commons.wikimedia.org/wiki/File:UB_City_towers,_Bangalore_(2025).jpg) | Gpkp | CC BY-SA 4.0 |
-| Mysore Palace | [A Courtyard of Amba Vilas Palace (Mysuru Palace), during day.jpg](https://commons.wikimedia.org/wiki/File:A_Courtyard_of_Amba_Vilas_Palace_(Mysuru_Palace),_during_day.jpg) | Shashank Mehendale | CC BY-SA 4.0 |
-| Goa | [1 Beach, Goa India, March 2013.jpg](https://commons.wikimedia.org/wiki/File:1_Beach,_Goa_India,_March_2013.jpg) | Saad Faruque | CC BY-SA 2.0 |
-| Badami cave temples | [Vishnu_image_inside_cave_number_3_in_Badami.jpg](https://commons.wikimedia.org/wiki/File:Vishnu_image_inside_cave_number_3_in_Badami.jpg) | Dineshkannambadi (talk) 03:35, 13 August 2008 (UTC) | CC BY-SA 3.0 |
-| Hampi | [Wide_angle_of_Galigopuram_of_Virupaksha_Temple,_Hampi_(04)_(cropped).jpg](https://commons.wikimedia.org/wiki/File:Wide_angle_of_Galigopuram_of_Virupaksha_Temple,_Hampi_(04)_(cropped).jpg) | iMahesh | CC BY-SA 4.0 |
-| Hussain Sagar | [Aerial_view_of_Hussain_Sagar_from_Bansalipet.jpg](https://commons.wikimedia.org/wiki/File:Aerial_view_of_Hussain_Sagar_from_Bansalipet.jpg) | iMahesh | CC BY-SA 4.0 |
-| Qutb Shahi tombs | [Badi Baoli, Qutb Shahi Tombs.jpg](https://commons.wikimedia.org/wiki/File:Badi_Baoli,_Qutb_Shahi_Tombs.jpg) | Abhi91m | CC BY-SA 4.0 |
-| Dubai | [Ain Dubai, light show of the ferris wheel located in Dubai, United Arab Emirates.jpg](https://commons.wikimedia.org/wiki/File:Ain_Dubai,_light_show_of_the_ferris_wheel_located_in_Dubai,_United_Arab_Emirates.jpg) | Richard N Horne | CC BY-SA 4.0 |
-| Kodaikanal Lake | [Kodaikanal_lake.jpg](https://commons.wikimedia.org/wiki/File:Kodaikanal_lake.jpg) | Unknown | CC BY-SA 3.0 |
-| Udupi Sri Krishna Matha | [Udupi_Sri_Krishna_Matha_Temple.jpg](https://commons.wikimedia.org/wiki/File:Udupi_Sri_Krishna_Matha_Temple.jpg) | Ashok Prabhakaran from Chennai, India | CC BY-SA 2.0 |
-| Nilgiri Mountain Railway | [NMR_train_at_Ketti_05-02-26_75.jpeg](https://commons.wikimedia.org/wiki/File:NMR_train_at_Ketti_05-02-26_75.jpeg) | A.M.Hurrell (photo)No machine-readable author provided. AHEMSLTD~commonswiki assumed (based on copyright claims). | CC BY 2.5 |
-| Shore Temple | [Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg](https://commons.wikimedia.org/wiki/File:Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg) | Swarna1311 | CC BY-SA 4.0 |
-| Pamban Bridge | [Pamban_Bridge_Train_Passing.jpg](https://commons.wikimedia.org/wiki/File:Pamban_Bridge_Train_Passing.jpg) | Shaswat Nimesh | CC BY-SA 4.0 |
-| Cubbon Park | [Cubbon Park - Bamboo green..JPG](https://commons.wikimedia.org/wiki/File:Cubbon_Park_-_Bamboo_green..JPG) | Nvvchar | CC BY-SA 3.0 |
-| Ajanta Caves | [Ajanta_(63).jpg](https://commons.wikimedia.org/wiki/File:Ajanta_(63).jpg) | No machine-readable author provided. Soman assumed (based on copyright claims). | CC BY 2.5 |
-| Sringeri Sharada Peetham | [Vidyashankara_Temple_at_Shringeri.jpg](https://commons.wikimedia.org/wiki/File:Vidyashankara_Temple_at_Shringeri.jpg) | Calvinkrishy | CC BY-SA 2.5 |
-| Gol Gumbaz | [Gol_Gumbaz_-4,_Bijapur,_Karnataka.jpg](https://commons.wikimedia.org/wiki/File:Gol_Gumbaz_-4,_Bijapur,_Karnataka.jpg) | Mukul Banerjee | CC BY-SA 3.0 |
+| Ajanta Caves, Maharashtra | [Pexels photo 32491309](https://www.pexels.com/photo/32491309/) | Pexels contributor | Pexels License |
+| Alappuzha houseboats | [Pexels photo 12950219](https://www.pexels.com/photo/12950219/) | Pexels contributor | Pexels License |
+| Bengaluru aerial | [Pexels photo 37088158](https://www.pexels.com/photo/37088158/) | Pexels contributor | Pexels License |
+| Chapora Beach, Goa | [Pexels photo 28550376](https://www.pexels.com/photo/28550376/) | Pexels contributor | Pexels License |
+| Charminar, Hyderabad | [Pexels photo 33813000](https://www.pexels.com/photo/33813000/) | Pexels contributor | Pexels License |
+| Chikmagalur hills | [Pexels photo 11758101](https://www.pexels.com/photo/11758101/) | Pexels contributor | Pexels License |
+| Dubai Marina at sunset | [Pexels photo 35464623](https://www.pexels.com/photo/35464623/) | Pexels contributor | Pexels License |
+| French Quarter, Puducherry | [Pexels photo 41195112](https://www.pexels.com/photo/41195112/) | Pexels contributor | Pexels License |
+| Golconda Fort, Hyderabad | [Pexels photo 29221924](https://www.pexels.com/photo/29221924/) | Pexels contributor | Pexels License |
+| Hampi ruins at sunrise | [Pexels photo 37626185](https://www.pexels.com/photo/37626185/) | Pexels contributor | Pexels License |
+| Hampi temples at sunset | [Pexels photo 37626184](https://www.pexels.com/photo/37626184/) | Pexels contributor | Pexels License |
+| Kerala backwaters sunrise | [Pexels photo 32518360](https://www.pexels.com/photo/32518360/) | Pexels contributor | Pexels License |
+| Kodaikanal Lake boating | [Pexels photo 35761660](https://www.pexels.com/photo/35761660/) | Pexels contributor | Pexels License |
+| Madikeri hills, Coorg | [Pexels photo 35688870](https://www.pexels.com/photo/35688870/) | Pexels contributor | Pexels License |
+| Mysore Palace | [Pexels photo 37032417](https://www.pexels.com/photo/37032417/) | Pexels contributor | Pexels License |
+| Nilgiri mountain train, Ooty | [Pexels photo 39399049](https://www.pexels.com/photo/39399049/) | Pexels contributor | Pexels License |
+| Pamban Bridge, Rameshwaram | [Pexels photo 32603973](https://www.pexels.com/photo/32603973/) | Pexels contributor | Pexels License |
+| Pattadakal temples, Karnataka | [Pexels photo 31969428](https://www.pexels.com/photo/31969428/) | Pexels contributor | Pexels License |
+| School bus | [Pexels photo 27173850](https://www.pexels.com/photo/27173850/) | Pexels contributor | Pexels License |
+| Temple gopuram, India | [Pexels photo 38122489](https://www.pexels.com/photo/38122489/) | Pexels contributor | Pexels License |
+| Temple in greenery, Karnataka | [Pexels photo 39343031](https://www.pexels.com/photo/39343031/) | Pexels contributor | Pexels License |
+| Travel group with tour bus | [Pexels photo 41300482](https://www.pexels.com/photo/41300482/) | Pexels contributor | Pexels License |
+| Virupaksha Temple, Hampi | [Pexels photo 13729197](https://www.pexels.com/photo/13729197/) | Pexels contributor | Pexels License |
+| Water park slides | [Pexels photo 31166929](https://www.pexels.com/photo/31166929/) | Pexels contributor | Pexels License |
+| Waterfall, Coorg region | [Pexels photo 26974672](https://www.pexels.com/photo/26974672/) | Pexels contributor | Pexels License |
+| checklist | [Pexels photo 28550376](https://www.pexels.com/photo/28550376/) | Pexels contributor | Pexels License |
+| contacts | [Pexels photo 38122489](https://www.pexels.com/photo/38122489/) | Pexels contributor | Pexels License |
+| custom | [Pexels photo 34293574](https://www.pexels.com/photo/34293574/) | Pexels contributor | Pexels License |
+| enquiry | [Pexels photo 32603973](https://www.pexels.com/photo/32603973/) | Pexels contributor | Pexels License |
+| faq | [Pexels photo 12950219](https://www.pexels.com/photo/12950219/) | Pexels contributor | Pexels License |
+| footer | [Pexels photo 37626185](https://www.pexels.com/photo/37626185/) | Pexels contributor | Pexels License |
+| form | [Pexels photo 37187395](https://www.pexels.com/photo/37187395/) | Pexels contributor | Pexels License |
+| intro | [Pexels photo 26974672](https://www.pexels.com/photo/26974672/) | Pexels contributor | Pexels License |
+| listing | [Pexels photo 38466805](https://www.pexels.com/photo/38466805/) | Pexels contributor | Pexels License |
+| people | [Pexels photo 31969428](https://www.pexels.com/photo/31969428/) | Pexels contributor | Pexels License |
+| rail | [Pexels photo 39343031](https://www.pexels.com/photo/39343031/) | Pexels contributor | Pexels License |
+| regions | [Pexels photo 39399049](https://www.pexels.com/photo/39399049/) | Pexels contributor | Pexels License |
+| services | [Pexels photo 11758101](https://www.pexels.com/photo/11758101/) | Pexels contributor | Pexels License |
+| sizes | [Pexels photo 31912392](https://www.pexels.com/photo/31912392/) | Pexels contributor | Pexels License |
+| steps | [Pexels photo 35761660](https://www.pexels.com/photo/35761660/) | Pexels contributor | Pexels License |
+| types | [Pexels photo 35464623](https://www.pexels.com/photo/35464623/) | Pexels contributor | Pexels License |
+| visit | [Pexels photo 37032417](https://www.pexels.com/photo/37032417/) | Pexels contributor | Pexels License |
+| Madikeri, Coorg | [Pexels photo 33046721](https://www.pexels.com/photo/33046721/) | Pexels contributor | Pexels License |
+| Madikeri hills | [Pexels photo 33543131](https://www.pexels.com/photo/33543131/) | Pexels contributor | Pexels License |

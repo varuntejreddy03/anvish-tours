@@ -389,3 +389,14 @@ body::before { content:''; position:fixed; z-index:60; inset:0 auto auto 0; heig
 
 /* FAQ chevron + summary icon alignment */
 summary svg { display:block; flex:none; align-self:center; transition:rotate .3s; }
+
+/* card buttons: icon circle fully inside, never clipped at the edge */
+.btn { max-width: 100%; }
+.tour-actions .btn { flex: 1 1 0; min-width: 0; }
+.tour-actions .btn.small { gap: 6px; padding: 4px 4px 4px 14px; font-size: .9rem; }
+.tour-actions .btn.small svg { width: 30px; height: 30px; padding: 7px; }
+.destinations .btn.small, .cards .btn.small { min-width: 0; gap: 6px; padding-left: 14px; }
+@media (max-width: 400px) {
+  .tour-actions { flex-direction: column; }
+  .tour-actions .btn { width: 100%; justify-content: space-between; }
+}

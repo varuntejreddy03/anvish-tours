@@ -67,3 +67,5 @@ Real photographs from Pexels and Unsplash, used under the Pexels License and Uns
 | Phi Phi Islands, Thailand | [Pexels photo 33053823](https://www.pexels.com/photo/33053823/) | Joonseok Park | Pexels License |
 
 Client group photographs (shared by Anvish Tours, Dec 2026) are used in the home gallery, people cards, service previews, heroes and section backdrops; EXIF orientation baked in, resized/cropped. Replaced weak stock: motorcycle, statue head, hoodie street, dark statue, US tour bus, parking-lot hero, repeated waterfall/Charminar/beach.
+| Varanasi ghats, Kashi | [Pexels photo 38023853](https://www.pexels.com/photo/38023853/) | Pexels contributor | Pexels License |
+| Murudeshwara temple from beach | [Pexels photo 35587805](https://www.pexels.com/photo/35587805/) | Pavan Prasad | Pexels License |

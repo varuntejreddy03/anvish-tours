@@ -1,5 +1,5 @@
 // Client's brochure itineraries. Spelling of place names corrected (see CLIENT_CONFIRM.md).
-export type Tour = { name: string; duration: string; nights: number; region: string; weekdaysOnly: boolean; img: string; alt: string; days: string[][] };
+export type Tour = { name: string; duration: string; nights: number; region: string; weekdaysOnly: boolean; img: string; alt: string; days: string[][]; placesOnly?: boolean };
 
 export const tourSlug = (t: Tour) => t.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
@@ -618,6 +618,38 @@ export const tours: Tour[] = [
    [
     "Arrival"
    ]
+  ]
+ },
+ {
+  "name": "Honnavara - Murudeshwara - Yana",
+  "duration": "2 Nights 3 Days",
+  "nights": 2,
+  "region": "Karnataka",
+  "weekdaysOnly": false,
+  "img": "honnavara-murudeshwara-yana.webp",
+  "alt": "Murudeshwara temple and Shiva statue from the beach",
+  "days": [
+   ["Departure, Night Journey towards Honnavara"],
+   ["Reach Honnavara, Fresh up and Breakfast","Honnavara Backwater","Lunch","Mangrove Forest","Murudeshwara Temple & Beach","Night Halt @ Honnavara"],
+   ["Honnavara Eco Beach","Breakfast","Mirjan Fort","Gokarna Temple & Beach","Karwar Beach","Lunch","INS Warship Armed Force Museum","Return to Honnavara, Night Halt @ Honnavara"],
+   ["Fresh up and Breakfast","Journey towards Vibhuthi Falls","Lunch","Yana","Sahasra Linga","Sirsi Marikamba Temple","Dinner, Night Journey towards Bangalore"],
+   ["Reach Bangalore"]
+  ]
+ },
+ {
+  "name": "North India Tour",
+  "duration": "Long tour, ask for dates",
+  "nights": 0,
+  "region": "North India",
+  "weekdaysOnly": false,
+  "placesOnly": true,
+  "img": "north-india.webp",
+  "alt": "Boats and temples on the ghats of Kashi, Varanasi",
+  "days": [
+   ["Mangalagiri","Vijayawada","Annavaram","Simhachalam","R.K. Beach, Visakhapatnam","Konark Sun Temple","Chandrabhaga Beach","Puri Jagannath Temple","Bhubaneswar Lingaraj Temple"],
+   ["Gaya Vishnu Pada","Mangala Gowri Shakti Peetam","Seetharkundu Ghat","Bodh Gaya Thailand Temple","Buddha Statue, Bodhi Vriksha","Kashi Ganga Aarti","Manikarnika Ghat, Harishchandra Ghat","Vishalakshi, Kashi Vishwanath"],
+   ["Ayodhya Srirama Mandir","Sarayu River, Hanuman Mandir","Prayagraj Triveni Sangam Snana","Ujjain Mahakala Jyotirlinga","Harsiddhi Mata Shakti Peeth","Shree Kalabhairava","Kali Matha Shakti Peeth, Shipra River & Ghat","Omkareshwar Jyotirlinga"],
+   ["Shirdi Sai Baba Darshan","Shani Shingnapur","Pandharpur Vittala Temple","Gajanan Math, Gopalapura","Sakku Bai Mandir","Kaikadi Math, Vishnu Padam"]
   ]
  }
 ];

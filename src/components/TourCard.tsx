@@ -24,7 +24,7 @@ export function TourCard({ tour: t }: { tour: Tour }) {
         <h2>{t.name}</h2>
         <p className="tour-stops">{highlights(t)}</p>
         <div className="tour-actions">
-          <button className="btn small ghost" type="button" onClick={() => dialog.current?.showModal()}><CalendarDays size={16} aria-hidden />Day by day</button>
+          <button className="btn small ghost" type="button" onClick={() => dialog.current?.showModal()}><CalendarDays size={16} aria-hidden />{t.placesOnly ? 'Tourist places' : 'Day by day'}</button>
           <a className="btn small" href={ask}><WhatsAppIcon size={16} aria-hidden />Ask price</a>
         </div>
       </div>
@@ -35,7 +35,7 @@ export function TourCard({ tour: t }: { tour: Tour }) {
           <h3>{t.name}</h3>
           <ol className="route">
             {t.days.map((stops, d) => (
-              <li key={d}><strong>Day {d + 1}</strong><ul>{stops.map((stop, n) => <li key={n}>{stop}</li>)}</ul></li>
+              <li key={d}><strong>{t.placesOnly ? 'Tourist places' : `Day ${d + 1}`}</strong><ul>{stops.map((stop, n) => <li key={n}>{stop}</li>)}</ul></li>
             ))}
           </ol>
           <a className="btn" href={ask}><WhatsAppIcon size={18} aria-hidden />Ask for price</a>

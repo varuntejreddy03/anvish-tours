@@ -177,12 +177,16 @@ details[open] summary svg { rotate: 180deg; }
 
 /* every call to action is a button */
 .hero p .btn { margin-top: 20px; } .hero .btn:not(.ghost) { color: var(--deep); }
-.regions { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 16px; list-style: none; margin-top: 32px; }
-.regions li { display: flex; flex-direction: column; align-items: flex-start; padding: 24px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); }
-.regions h3 { margin: 0; font-size: 2rem; }
-.regions p { margin: 8px 0 16px; color: var(--muted); }
-.regions .facts { color: var(--brand); font-weight: 700; margin-bottom: 0; }
-.regions .btn { margin-top: auto; }
+.destinations-intro { max-width: 640px; margin-top: 14px; color: var(--muted); font-size: 1.1rem; }
+.destinations { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; list-style: none; margin-top: 32px; }
+.destinations li { grid-column: span 2; display: flex; flex-direction: column; align-items: flex-start; scroll-margin-top: 110px; }
+.destinations li:nth-child(4) { grid-column: 2 / span 2; }
+.destinations img { width: 100%; aspect-ratio: 3/2; object-fit: cover; border-radius: 18px; margin-bottom: 14px; transition: scale .8s ease; }
+.destinations li:hover img { scale: 1.02; }
+.destinations h3 { margin: 0; font-size: 1.9rem; }
+.destinations p { margin: 6px 0 16px; color: var(--muted); }
+.destinations .btn { margin-top: auto; }
+@media (max-width: 960px) { .destinations { grid-template-columns: repeat(2, minmax(0, 1fr)); } .destinations li, .destinations li:nth-child(4) { grid-column: auto; } .destinations li:last-child { grid-column: 1 / -1; } }
 .faq summary { min-height: 60px; font-size: 1.1rem; }
 .credits li { margin-bottom: 14px; }
 
@@ -323,8 +327,8 @@ ul.wrap.cards { margin-top: 0; }
   .actions .btn { justify-content: space-between; }
   .booking { padding: 16px; }
   /* long rows become swipe rows, so the page is shorter */
-  .regions, .people { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: -16px; padding: 0 16px 12px; scroll-padding-inline: 16px; }
-  .regions li, .people li { flex: 0 0 78%; scroll-snap-align: start; }
+  .destinations, .people { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: -16px; padding: 0 16px 12px; scroll-padding-inline: 16px; }
+  .destinations li, .people li { flex: 0 0 78%; scroll-snap-align: start; }
   .cards.four { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .cards.four li { padding: 16px; }
   .cards.four h2, .cards.four h3 { font-size: 1.35rem; }
@@ -345,7 +349,7 @@ body::before { content:''; position:fixed; z-index:60; inset:0 auto auto 0; heig
 @keyframes loadbar { from { scale:0 1; } 70% { scale:.82 1; opacity:1; } to { scale:1 1; opacity:0; } }
 .tour-photo,.card,.people li { background:linear-gradient(100deg,var(--tint) 40%,#fff 50%,var(--tint) 60%); background-size:200% 100%; animation:shimmer 1.4s linear infinite; }
 @keyframes shimmer { to { background-position:-200% 0; } }
-.tour-photo img,.card img,.people img,.backdrop { animation:img-in .9s cubic-bezier(.16,1,.3,1) both; }
+.tour-photo img,.card img,.people img,.destinations img,.backdrop { animation:img-in .9s cubic-bezier(.16,1,.3,1) both; }
 @keyframes img-in { from { opacity:0; scale:1.05; } to { opacity:1; scale:1; } }
 .hero.slides figure img { animation:hero-drift 24s calc(var(--n) * 6s) ease-in-out infinite alternate; }
 .hero.slides figure:nth-child(even) img { animation-name:hero-drift-r; }

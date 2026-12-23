@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { Menu, MessageCircle, Phone, X } from 'lucide-react';
-import { address, nav, site, wa } from '../data/site';
-import { tours } from '../data/tours';
+import { address, destinations, nav, site, wa } from '../data/site';
 import { Backdrop } from './Backdrop';
 
 export function Header({ path }: { path: string }) {
@@ -32,8 +31,6 @@ export function Header({ path }: { path: string }) {
   );
 }
 
-const regions = [...new Set(tours.map((t) => t.region))];
-
 export function Footer() {
   return (
     <footer className="footer has-bg dark">
@@ -52,15 +49,14 @@ export function Footer() {
           <h2>Explore</h2>
           <ul>{nav.map(([href, label]) => <li key={href}><a href={href}>{label}</a></li>)}</ul>
         </nav>
-        <nav aria-label="Tours by region">
-          <h2>Tours</h2>
-          <ul>{regions.map((r) => <li key={r}><a href={`/packages/?region=${encodeURIComponent(r)}`}>{r}</a></li>)}</ul>
+        <nav aria-label="Island and international tours">
+          <h2>More tours</h2>
+          <ul>{destinations.map((d) => <li key={d.slug}><a href={`/international/#${d.slug}`}>{d.name}</a></li>)}</ul>
         </nav>
         <div>
           <h2>Contact</h2>
           <ul>
             <li><a href={`tel:${site.phone.tel}`}>Call {site.phone.display}</a></li>
-            <li><a href={`tel:${site.office.tel}`}>Office {site.office.display}</a></li>
             <li><a href={wa()}>WhatsApp {site.office.display}</a></li>
             <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
             <li><a href={site.instagram} target="_blank" rel="noopener">Instagram</a></li>

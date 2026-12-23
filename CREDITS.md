@@ -40,7 +40,6 @@ Real photographs from Pexels and Unsplash, used under the Pexels License and Uns
 | listing | [Pexels photo 26974671](https://www.pexels.com/photo/26974671/) | Pexels contributor | Pexels License |
 | people | [Pexels photo 13729200](https://www.pexels.com/photo/13729200/) | Pexels contributor | Pexels License |
 | rail | [Pexels photo 37626187](https://www.pexels.com/photo/37626187/) | Pexels contributor | Pexels License |
-| regions | [Pexels photo 33812999](https://www.pexels.com/photo/33812999/) | Pexels contributor | Pexels License |
 | services | [Pexels photo 35464621](https://www.pexels.com/photo/35464621/) | Pexels contributor | Pexels License |
 | sizes | [Pexels photo 32491307](https://www.pexels.com/photo/32491307/) | Pexels contributor | Pexels License |
 | steps | [Pexels photo 33813002](https://www.pexels.com/photo/33813002/) | Pexels contributor | Pexels License |
@@ -61,3 +60,8 @@ Real photographs from Pexels and Unsplash, used under the Pexels License and Uns
 | Palolem Beach sunset hero | [Unsplash photo by Rohit Sardar](https://images.unsplash.com/photo-1713776912698-52b67d0de0f7) | Rohit Sardar | Unsplash License |
 | Mysore Palace night hero | [Unsplash photo by Mahendra Chowdary](https://unsplash.com/@mahendrachowdary) | Mahendra Chowdary | Unsplash License |
 | Munnar tea gardens hero | [Unsplash photo by Antony Palathinkal](https://unsplash.com/@antony_palathinkal) | Antony Palathinkal | Unsplash License |
+| Dubai skyline and Burj Khalifa at night | [Pexels photo 5577693](https://www.pexels.com/photo/5577693/) | Maria Charizani | Pexels License |
+| Sigiriya Rock Fortress, Sri Lanka | [Pexels photo 34128249](https://www.pexels.com/photo/34128249/) | Stephanie Perera | Pexels License |
+| Beach in the Andaman and Nicobar Islands | [Pexels photo 29175703](https://www.pexels.com/photo/29175703/) | Jayanth Muppaneni | Pexels License |
+| Kayaks at Minicoy, Lakshadweep | [Pexels photo 14646510](https://www.pexels.com/photo/14646510/) | Irshad RH | Pexels License |
+| Phi Phi Islands, Thailand | [Pexels photo 33053823](https://www.pexels.com/photo/33053823/) | Joonseok Park | Pexels License |

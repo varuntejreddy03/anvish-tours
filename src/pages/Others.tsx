@@ -1,7 +1,7 @@
 import { Backdrop } from '../components/Backdrop';
-import { BriefcaseBusiness, Building2, Mail, MessageCircle, Phone, UserRound, UsersRound } from 'lucide-react';
+import { BriefcaseBusiness, Mail, MessageCircle, Phone, UserRound, UsersRound } from 'lucide-react';
 import { Actions, Closing } from '../components/Actions';
-import { Faq } from '../components/Info';
+import { Destinations, Faq } from '../components/Info';
 import { tours } from '../data/tours';
 import { Enquiry, International as InternationalForm } from '../components/Forms';
 import { Hero } from '../components/Hero';
@@ -95,6 +95,7 @@ export const International = () => (
         </ul>
       </div>
     </section>
+    <Destinations />
     <section className="has-bg section dark">
 <Backdrop img="enquiry" />
       <div className="wrap split">
@@ -121,7 +122,6 @@ export const International = () => (
 const contacts = [
   [Phone, 'Call', site.phone.display, `tel:${site.phone.tel}`, 'Call now'],
   [MessageCircle, 'WhatsApp', site.office.display, wa(), 'Open chat'],
-  [Building2, 'Office line', site.office.display, `tel:${site.office.tel}`, 'Call office'],
   [Mail, 'Email', site.email, `mailto:${site.email}`, 'Write to us'],
 ] as const;
 
@@ -132,7 +132,7 @@ export const Contact = () => (
     </Hero>
     <section className="has-bg section">
 <Backdrop img="contacts" />
-      <ul className="wrap cards four" data-stagger>
+      <ul className="wrap cards" data-stagger>
         {contacts.map(([Icon, label, value, href, action]) => (
           <li key={label}><Icon size={28} aria-hidden /><h2>{label}</h2><p>{value}</p><a className="btn small ghost" href={href}>{action}</a></li>
         ))}

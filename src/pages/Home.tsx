@@ -4,7 +4,7 @@ import { Closing } from '../components/Actions';
 import { Hero } from '../components/Hero';
 import { TripBuilder } from '../components/TripBuilder';
 import { highlights } from '../components/TourCard';
-import { Faq, Regions } from '../components/Info';
+import { Destinations, Faq } from '../components/Info';
 import { Services } from '../components/Services';
 import { site } from '../data/site';
 import { tourSlug, tours } from '../data/tours';
@@ -52,7 +52,7 @@ export default function Home() {
 
       <Services />
 
-      <Regions />
+      <Destinations />
       <Steps />
       <Faq />
       <Visit />

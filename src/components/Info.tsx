@@ -1,35 +1,20 @@
 import { Backdrop } from './Backdrop';
-import { ArrowRight } from 'lucide-react';
-import { seatSizes } from '../data/site';
+import { MessageCircle } from 'lucide-react';
+import { destinations, seatSizes, wa } from '../data/site';
 import { tours } from '../data/tours';
-import { highlights } from './TourCard';
 
-// Everything here is counted from the client's brochure data, so it stays true when tours change.
-const regions = [...new Set(tours.map((t) => t.region))].map((name) => {
-  const list = tours.filter((t) => t.region === name);
-  const nights = list.map((t) => t.nights);
-  const [min, max] = [Math.min(...nights), Math.max(...nights)];
-  return {
-    name,
-    count: list.length,
-    length: min === max ? `${min} night${min > 1 ? 's' : ''}` : `${min} to ${max} nights`,
-    places: list.map((t) => t.name).join(', '),
-    sample: highlights(list[0]),
-  };
-});
-
-export const Regions = () => (
-  <section className="has-bg section">
-<Backdrop img="regions" />
+export const Destinations = () => (
+  <section className="section" id="destinations">
     <div className="wrap">
-      <h2 data-split>Tours by <em>region</em></h2>
-      <ul className="regions" data-stagger>
-        {regions.map((r) => (
-          <li key={r.name}>
-            <h3>{r.name}</h3>
-            <p className="facts">{r.count} {r.count > 1 ? 'tours' : 'tour'}, {r.length}</p>
-            <p>{r.places}</p>
-            <a className="btn ghost small" href={`/packages/?region=${encodeURIComponent(r.name)}`}>See {r.name} tours<ArrowRight size={16} aria-hidden /></a>
+      <h2 data-split>Island &amp; international <em>tours</em></h2>
+      <p className="destinations-intro">Dubai, Sri Lanka, Andaman &amp; Nicobar, Lakshadweep and Thailand, planned from Bengaluru for families, friends and company teams.</p>
+      <ul className="destinations" data-stagger>
+        {destinations.map((d) => (
+          <li key={d.slug} id={d.slug}>
+            <img src={`/assets/images/real/${d.img}`} alt={d.alt} width="1200" height="800" loading="lazy" />
+            <h3>{d.name}</h3>
+            <p>{d.places}</p>
+            <a className="btn small" href={wa(`Hello Anvish Tours, I want details for the ${d.name} tour.`)}><MessageCircle size={16} aria-hidden />Ask on WhatsApp</a>
           </li>
         ))}
       </ul>

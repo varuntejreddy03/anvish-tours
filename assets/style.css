@@ -466,3 +466,55 @@ section{padding:56px 0}
 .custom-form fieldset{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;border:1px solid #e7dfd2;border-radius:14px;padding:16px}
 .custom-form legend{font-weight:900;color:#0d3468;padding:0 6px}
 .custom-form button{grid-column:1/-1;justify-self:start}
+
+/* v16 editorial travel redesign — real photos, flat colour, no gradients/glass/globe */
+:root{--paper:#f7f2e9;--ink:#16222e;--navy:#0d3468;--deep:#071f3d;--rust:#b4552d;--line:#ddd2bf;--muted:#4c5a68}
+body{font-family:"Public Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3,.brand,.card .num{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.01em}
+header{background:var(--paper);backdrop-filter:none;border-bottom:1px solid var(--line)}
+.brand{color:var(--deep)}.brand small{color:var(--rust);font-family:"Public Sans",sans-serif}
+.links a{font-weight:600}.links a.active{color:var(--rust)}
+.btn{border-radius:4px;background:var(--navy);box-shadow:none;padding:12px 22px;min-height:48px;font-weight:700}
+.btn:hover{background:var(--deep);transform:none}
+.btn .arr{background:transparent;color:inherit;width:auto;height:auto}
+.btn-gold{background:var(--rust);color:#fff}.btn-gold:hover{background:#96431f}
+.btn-glass{background:#fff;color:var(--deep);border:1px solid var(--deep);backdrop-filter:none}
+.btn-glass:hover{background:var(--paper)}
+.btn.wa{background:#17663f}
+.hero,.page-hero{background:var(--paper)}
+.hero-shade{background:rgba(7,31,61,.58)}
+.photo-band-shade{background:rgba(7,31,61,.62)}
+#hero3d{display:none}
+.kicker{color:var(--rust);font-weight:700;font-size:12px}
+.hero h1 em,.page-hero h1 em{color:var(--rust);font-style:italic}
+.sec-head h2{color:var(--deep)}.sec-head p{color:var(--muted)}
+section.dark .sec-head h2{color:#fff}section.dark .sec-head p{color:#d7e0ea}
+.card,.tour-card,.vcard{border-radius:6px;border:1px solid var(--line);box-shadow:none;background:#fff}
+.card:hover{transform:none;box-shadow:none;border-color:var(--navy)}
+.card .num{color:var(--rust)}
+.img-slot{border-radius:6px;background:var(--deep);box-shadow:none}
+.img-slot img,.tour-card img,.vehicle-photos img{filter:saturate(.96)}
+.tour-card img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.tour-meta{color:var(--rust);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+.vehicle-photos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:0 0 28px}
+.vehicle-photos figure{margin:0}
+.vehicle-photos img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block;border-radius:6px}
+.vehicle-photos figcaption{font-size:14px;font-weight:600;color:var(--muted);padding-top:8px;border-top:2px solid var(--rust);margin-top:8px}
+.vcard{padding:20px}.vcard b{font-family:Fraunces,Georgia,serif;font-size:26px;color:var(--deep)}
+.cta{background:var(--deep);border-radius:6px}
+footer{background:var(--deep)}
+.progress{display:none}
+.reveal,.reveal-l,.reveal-r,.reveal-z{opacity:1!important;transform:none!important;transition:none}
+.trust-chips li{border-radius:4px;backdrop-filter:none}
+.route,.hero-picker{border-radius:6px;backdrop-filter:none;box-shadow:none}
+input,select,textarea{border-radius:4px}
+.credits-page{padding:120px 0 70px;max-width:980px}
+.credits-page h1{font-size:clamp(36px,5vw,56px);color:var(--deep)}
+.credits-table{overflow-x:auto;margin:28px 0}
+.credits-table table{border-collapse:collapse;width:100%;font-size:14px;background:#fff}
+.credits-table th,.credits-table td{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}
+.credits-table th{background:var(--paper)}
+@media(max-width:760px){.vehicle-photos{grid-template-columns:1fr}.vehicle-photos img{aspect-ratio:16/10}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.hero .kicker,.photo-band .kicker{color:#f2c894}
+header .wrap,header .nav{border-radius:0;box-shadow:none}

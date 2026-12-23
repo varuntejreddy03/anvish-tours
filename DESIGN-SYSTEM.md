@@ -1,6 +1,8 @@
-# Anvish Tours & Travels — Design System
-Research: Bengaluru competitors (Tejas, Gandhadagudi, Shanvi, NPK) lead with seater range, group use-cases (corporate/school/group), call/WhatsApp quote CTA. Take structure only, no copy/prices/claims.
-Palette from logo: navy #0d3468, deep #071f3d, sky #1791a8, paper #faf6ef, ink #071a30, sun #c9a24b accent sparingly.
-Type: Bricolage Grotesque display + Nunito body. Buttons: pill, navy primary / sky, 52px, arrow chip. Cards 20px radius, hairline borders.
-Motion: hero line stagger, route plane dash, scroll reveal, marquee services; reduced-motion static.
-Conversion: Call 8147967210 / WhatsApp office 9071656656. No prices/stats/testimonials invented. Vehicle sizes shown as enquiry ranges 5–60 seater, exact fleet to confirm.
+# Anvish Tours — design system (v16, 23 Dec 2026)
+Editorial travel style. Real photographs only (Wikimedia Commons, see CREDITS.md / /credits/); no AI/illustrative images.
+Type: Fraunces (display serif) + Public Sans (body).
+Palette: paper #f7f2e9, ink #16222e, navy #0d3468 / deep #071f3d (logo blue), rust #b4552d accent, hairline #ddd2bf.
+Flat colour only — no gradients, glassmorphism, glow, globe/3D, or scroll-hidden content. Radius 4–6px, hairline borders, no drop shadows.
+Buttons: rectangular, navy/rust/white, 48px targets. Conversion: Call 8147967210 / WhatsApp office 9071656656.
+Packages: 18 brochure tours, no timings, no prices. Customize Your Own Tour form to WhatsApp.
+StaffArc footer credit + photo credits link on every page.

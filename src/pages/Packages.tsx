@@ -48,7 +48,7 @@ export default function Packages() {
             </label>
           </div>
           <p className="count" aria-live="polite">{shown.length} {shown.length === 1 ? 'tour' : 'tours'}</p>
-          <div className="tour-grid">{shown.map((t) => <TourCard key={t.no} tour={t} />)}</div>
+          <div className="tour-grid">{shown.map((t) => <TourCard key={t.name} tour={t} />)}</div>
           {!shown.length && <p>No fixed tour matches. <a className="btn small" href="#custom">Send us your own route</a></p>}
         </div>
       </section>

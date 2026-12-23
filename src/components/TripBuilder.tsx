@@ -3,16 +3,16 @@ import { MessageCircle } from 'lucide-react';
 import { seatSizes, wa } from '../data/site';
 import { tours } from '../data/tours';
 
-// Signature: real tour numbers + real vehicle sizes, ending in a filled-in WhatsApp message.
+// Signature: real tours + real vehicle sizes, ending in a filled-in WhatsApp message.
 export function TripBuilder() {
   const [tour, setTour] = useState('');
   const [seats, setSeats] = useState(20);
   const [date, setDate] = useState('');
   const [pickup, setPickup] = useState('');
-  const chosen = tours.find((t) => String(t.no) === tour);
+  const chosen = tours.find((t) => t.name === tour);
   const message = [
     'Hello Anvish Tours, I want a trip quote.',
-    `Tour: ${chosen ? `No. ${chosen.no} ${chosen.name}` : 'My own route'}`,
+    `Tour: ${chosen ? chosen.name : 'My own route'}`,
     `Vehicle: ${seats} seater`,
     `Date: ${date.split('-').reverse().join('-')}`,
     `Pickup: ${pickup}`,
@@ -24,7 +24,7 @@ export function TripBuilder() {
         <label className="grow">Tour
           <select value={tour} onChange={(e) => setTour(e.target.value)}>
             <option value="">My own route</option>
-            {tours.map((t) => <option key={t.no} value={t.no}>{t.no}. {t.name} ({t.duration})</option>)}
+            {tours.map((t) => <option key={t.name} value={t.name}>{t.name} ({t.duration})</option>)}
           </select>
         </label>
         <label>Vehicle

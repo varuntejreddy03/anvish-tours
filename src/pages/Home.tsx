@@ -7,10 +7,10 @@ import { highlights } from '../components/TourCard';
 import { Faq, Regions } from '../components/Info';
 import { Services } from '../components/Services';
 import { site } from '../data/site';
-import { tours } from '../data/tours';
+import { tourSlug, tours } from '../data/tours';
 import { Visit } from './Others';
 
-const featured = [48, 20, 34, 29, 54, 35, 39, 59].map((no) => tours.find((t) => t.no === no)!);
+const featured = ['Alleppey - Cochin - House Boat', 'Coorg', 'Ooty - Coonoor', 'Hampi - Badami', 'Goa - Dandeli', 'Kodaikanal', 'Rameshwaram - Madhurai', 'Shirdi - Ajantha - Ellora'].map((name) => tours.find((t) => t.name === name)!);
 
 const slides = [
   { img: 'slide-kerala', alt: 'Houseboat on the palm-lined backwaters of Alappuzha, Kerala', place: 'Alappuzha' },
@@ -42,9 +42,9 @@ export default function Home() {
         <div className="wrap head"><h2 data-split>Where we <em>go</em></h2><a className="btn" href="/packages/">All {tours.length} tours</a></div>
         <div className="track">
           {featured.map((t) => (
-            <a className="card" key={t.no} href={`/packages/#tour-${t.no}`}>
+            <a className="card" key={t.name} href={`/packages/#${tourSlug(t)}`}>
               <img src={`/assets/images/real/${t.img}`} alt={t.alt} width="1100" height="733" loading="lazy" />
-              <span className="card-text"><b>{t.name}</b><span>Tour {t.no}, {t.duration.toLowerCase()}</span><span className="card-stops">{highlights(t)}</span></span>
+              <span className="card-text"><b>{t.name}</b><span>{t.duration}</span><span className="card-stops">{highlights(t)}</span></span>
             </a>
           ))}
         </div>

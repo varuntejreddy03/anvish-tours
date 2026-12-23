@@ -1,9 +1,10 @@
 // Client's brochure itineraries. Spelling of place names corrected (see CLIENT_CONFIRM.md).
-export type Tour = { no: number; name: string; duration: string; nights: number; region: string; weekdaysOnly: boolean; img: string; alt: string; days: string[][] };
+export type Tour = { name: string; duration: string; nights: number; region: string; weekdaysOnly: boolean; img: string; alt: string; days: string[][] };
+
+export const tourSlug = (t: Tour) => t.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 export const tours: Tour[] = [
  {
-  "no": 20,
   "name": "Coorg",
   "duration": "1 Night 2 Days",
   "nights": 1,
@@ -37,7 +38,6 @@ export const tours: Tour[] = [
   ]
  },
  {
-  "no": 21,
   "name": "Coorg Different Culture",
   "duration": "1 Night 2 Days",
   "nights": 1,
@@ -67,7 +67,6 @@ export const tours: Tour[] = [
   ]
  },
  {
-  "no": 24,
   "name": "Chikkamagaluru-2",
   "duration": "1 Night 2 Days",
   "nights": 1,
@@ -101,7 +100,6 @@ export const tours: Tour[] = [
   ]
  },
  {
-  "no": 25,
   "name": "Sringeri - Kuppalli - Chikkamagaluru",
   "duration": "1 Night 2 Days",
   "nights": 1,
@@ -137,7 +135,6 @@ export const tours: Tour[] = [
   ]
  },
  {
-  "no": 29,
   "name": "Hampi - Badami",
   "duration": "1 Night 2 Days",
   "nights": 1,
@@ -170,7 +167,6 @@ export const tours: Tour[] = [
   ]
  },
  {
-  "no": 30,
   "name": "Mangalore - Udupi",
   "duration": "1 Night 2 Days",
   "nights": 1,
@@ -208,7 +204,6 @@ export const tours: Tour[] = [
   ]
  },
  {
-  "no": 31,
   "name": "Hampi - Badami - Vijayapura",
   "duration": "2 Nights 3 Days",
   "nights": 2,
@@ -250,7 +245,6 @@ export const tours: Tour[] = [
   ]
  },
  {
-  "no": 34,
   "name": "Ooty - Coonoor",
   "duration": "1 Night 2 Days",
   "nights": 1,
@@ -285,7 +279,6 @@ export const tours: Tour[] = [
   ]
  },
  {
-  "no": 35,
   "name": "Kodaikanal",
   "duration": "1 Night 2 Days",
   "nights": 1,
@@ -319,7 +312,6 @@ export const tours: Tour[] = [
   ]
  },
  {
-  "no": 36,
   "name": "Pondicherry - Mahabalipuram",
   "duration": "1 Night 2 Days",
   "nights": 1,
@@ -345,7 +337,6 @@ export const tours: Tour[] = [
   ]
  },
  {
-  "no": 37,
   "name": "Ooty - Coonoor - Black Thunder",
   "duration": "2 Nights 3 Days",
   "nights": 2,
@@ -387,7 +378,6 @@ export const tours: Tour[] = [
   ]
  },
  {
-  "no": 39,
   "name": "Rameshwaram - Madhurai",
   "duration": "1 Night 2 Days",
   "nights": 1,
@@ -420,7 +410,6 @@ export const tours: Tour[] = [
   ]
  },
  {
-  "no": 40,
   "name": "Hyderabad Package Tour",
   "duration": "1 Night 2 Days",
   "nights": 1,
@@ -450,7 +439,6 @@ export const tours: Tour[] = [
   ]
  },
  {
-  "no": 42,
   "name": "Hyderabad",
   "duration": "2 Nights 3 Days",
   "nights": 2,
@@ -489,7 +477,6 @@ export const tours: Tour[] = [
   ]
  },
  {
-  "no": 48,
   "name": "Alleppey - Cochin - House Boat",
   "duration": "1 Night 2 Days",
   "nights": 1,
@@ -524,7 +511,6 @@ export const tours: Tour[] = [
   ]
  },
  {
-  "no": 49,
   "name": "Alleppey - Cochin - Trivandrum",
   "duration": "2 Nights 3 Days",
   "nights": 2,
@@ -558,7 +544,6 @@ export const tours: Tour[] = [
   ]
  },
  {
-  "no": 54,
   "name": "Goa - Dandeli",
   "duration": "2 Nights 3 Days",
   "nights": 2,
@@ -604,7 +589,6 @@ export const tours: Tour[] = [
   ]
  },
  {
-  "no": 59,
   "name": "Shirdi - Ajantha - Ellora",
   "duration": "3 Nights 4 Days",
   "nights": 3,

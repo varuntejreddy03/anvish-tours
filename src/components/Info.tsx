@@ -41,7 +41,7 @@ const questions = [
   ['What do you need to quote a trip?', 'Date, pickup point, destination, number of people and when you want to be back.'],
   ['What vehicle sizes can we ask for?', `${seatSizes.join(', ')} seats. The exact vehicle is confirmed on enquiry.`],
   ['Can the route be changed?', 'Yes, write what you want for each day in the custom tour form, with your food menu and room sharing.'],
-  ['Do tours run every day?', `Tour ${tours.filter((t) => t.weekdaysOnly).map((t) => t.no).join(' and ')} run on weekdays only. Ask us about dates for the others.`],
+  ['Do tours run every day?', `${tours.filter((t) => t.weekdaysOnly).map((t) => t.name).join(' and ')} run on weekdays only. Ask us about dates for the others.`],
   ['Do you take school and corporate groups?', 'Yes. Send the group size and route.'],
   ['When can we call?', 'The office is open 24 hours.'],
 ];

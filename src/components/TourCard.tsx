@@ -1,7 +1,7 @@
 import { useRef } from 'react';
 import { CalendarDays, MessageCircle, X } from 'lucide-react';
 import { wa } from '../data/site';
-import type { Tour } from '../data/tours';
+import { tourSlug, type Tour } from '../data/tours';
 
 // Sightseeing stops only: itinerary lines can hold several, mixed with meals, halts and travel.
 const skip = /departure|arrival|^reach|fresh|breakfast|lunch|dinner|return|journey|night|campfire|shopping|on the way|check|sight ?seeing|^after|^visit to beach/i;
@@ -12,12 +12,11 @@ export const highlights = (t: Tour) =>
 
 export function TourCard({ tour: t }: { tour: Tour }) {
   const dialog = useRef<HTMLDialogElement>(null);
-  const ask = wa(`Hello Anvish Tours, I want details for Tour ${t.no} ${t.name}.`);
+  const ask = wa(`Hello Anvish Tours, I want details for the ${t.name} tour.`);
   return (
-    <article className="tour" id={`tour-${t.no}`}>
+    <article className="tour" id={tourSlug(t)}>
       <div className="tour-photo">
         <img src={`/assets/images/real/${t.img}`} alt={t.alt} width="1100" height="733" loading="lazy" />
-        <span>Tour {t.no}</span>
       </div>
       <div className="tour-body">
         <p className="tour-meta">{t.region} · {t.duration}{t.weekdaysOnly && ' · weekdays only'}</p>
@@ -31,7 +30,7 @@ export function TourCard({ tour: t }: { tour: Tour }) {
       <dialog ref={dialog} className="drawer" aria-label={`${t.name} itinerary`} data-lenis-prevent onClick={(e) => e.target === e.currentTarget && dialog.current?.close()}>
         <div className="drawer-in">
           <form method="dialog"><button className="round close" aria-label="Close itinerary"><X size={20} aria-hidden /></button></form>
-          <p className="tour-meta">Tour {t.no} · {t.duration}</p>
+          <p className="tour-meta">{t.region} · {t.duration}</p>
           <h3>{t.name}</h3>
           <ol className="route">
             {t.days.map((stops, d) => (

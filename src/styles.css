@@ -247,7 +247,6 @@ html { scroll-padding-top: 100px; }
 .tour-photo { position: relative; overflow: hidden; }
 .tour-photo img { width: 100%; aspect-ratio: 4/3; object-fit: cover; transition: scale .7s; }
 .tour:hover .tour-photo img { scale: 1.06; }
-.tour-photo span { position: absolute; top: 12px; left: 12px; padding: 4px 14px; border-radius: 99px; background: var(--white); color: var(--deep); font-weight: 700; font-size: .85rem; }
 .tour-body { display: flex; flex: 1; flex-direction: column; padding: 18px; }
 .tour-meta { margin: 0 0 6px; color: var(--brand); font-weight: 600; font-size: .9rem; }
 .tour h2 { font-size: 1.75rem; margin-bottom: 6px; }

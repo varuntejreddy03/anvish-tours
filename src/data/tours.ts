@@ -44,7 +44,7 @@ export const tours: Tour[] = [
   "region": "Karnataka",
   "weekdaysOnly": false,
   "img": "coorg-culture.webp",
-  "alt": "Golden Temple, Bylakuppe",
+  "alt": "Misty green hills near Madikeri, Coorg",
   "days": [
    [
     "Departure, on the Way Nagarahole",
@@ -73,7 +73,7 @@ export const tours: Tour[] = [
   "region": "Karnataka",
   "weekdaysOnly": true,
   "img": "contact-journey.webp",
-  "alt": "Charmadi Ghat road, Chikkamagaluru",
+  "alt": "Western Ghats mountains, Chikkamagaluru",
   "days": [
    [
     "Departure (Night Journey)"
@@ -210,7 +210,7 @@ export const tours: Tour[] = [
   "region": "Karnataka",
   "weekdaysOnly": false,
   "img": "vijayapura.webp",
-  "alt": "Gol Gumbaz, Vijayapura",
+  "alt": "Pattadakal temples, Karnataka",
   "days": [
    [
     "Departure (Night Journey)"
@@ -318,7 +318,7 @@ export const tours: Tour[] = [
   "region": "Tamil Nadu",
   "weekdaysOnly": false,
   "img": "pondicherry.webp",
-  "alt": "Shore Temple, Mahabalipuram",
+  "alt": "French Quarter street, Pondicherry",
   "days": [
    [
     "Departure by Bus"
@@ -343,7 +343,7 @@ export const tours: Tour[] = [
   "region": "Tamil Nadu",
   "weekdaysOnly": false,
   "img": "black-thunder.webp",
-  "alt": "Coonoor, Nilgiris",
+  "alt": "Water park slides at Black Thunder",
   "days": [
    [
     "Departure (Night Journey)"
@@ -416,7 +416,7 @@ export const tours: Tour[] = [
   "region": "Hyderabad",
   "weekdaysOnly": false,
   "img": "hyderabad.webp",
-  "alt": "Hussain Sagar, Hyderabad",
+  "alt": "Charminar, Hyderabad",
   "days": [
    [
     "Departure By Bus"
@@ -517,7 +517,7 @@ export const tours: Tour[] = [
   "region": "Kerala",
   "weekdaysOnly": false,
   "img": "alleppey-trivandrum.webp",
-  "alt": "Kovalam beach",
+  "alt": "Houseboats on the Kerala backwaters",
   "days": [
    [
     "Departure, Journey towards Trivandrum (on the way Dinner)"
@@ -595,7 +595,7 @@ export const tours: Tour[] = [
   "region": "Maharashtra",
   "weekdaysOnly": false,
   "img": "shirdi-ellora.webp",
-  "alt": "Ajanta Caves",
+  "alt": "Ajanta cave hills, Maharashtra",
   "days": [
    [
     "Departure, Journey towards Shani Shingnapur (on the way dinner)"

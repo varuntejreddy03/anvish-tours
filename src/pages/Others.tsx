@@ -32,15 +32,15 @@ const Title = ({ h1, children }: { h1: string; children: React.ReactNode }) => (
 );
 
 const travellers = [
-  ['people-family', 'Families', 'River and green hills', 'a family trip'],
-  ['people-school', 'Schools', 'Colourful hillside town', 'a school trip'],
-  ['people-company', 'Companies', 'City road at sunset', 'a corporate outing'],
-  ['people-friends', 'Friends and communities', 'Sandy beach and sea', 'a group trip'],
+  ['people-family', 'Families', 'Family group seated under a large tree on tour', 'a family trip'],
+  ['people-school', 'Schools', 'School group at Charminar, Hyderabad', 'a school trip'],
+  ['people-company', 'Companies', 'Group with their coach on a day out', 'a corporate outing'],
+  ['people-friends', 'Friends and communities', 'Group celebrating on a river rafting day', 'a group trip'],
 ];
 
 export const About = () => (
   <>
-    <Hero slides={[{ img: 'about-road', alt: 'Road through green hills under blue sky', place: 'Karnataka' }]} title="A tour office in" accent="Banashankari" />
+    <Hero slides={[{ img: 'about-road', alt: 'Anvish Tours group in front of Mysuru Palace', place: 'Mysuru Palace' }]} title="A tour office in" accent="Banashankari" />
     <section className="has-bg section">
 <Backdrop img="intro" />
       <p className="wrap statement" data-words>{site.name} arranges tours for individuals, families, schools, companies and large groups, in vehicles from 5 to 60 seats.</p>
@@ -127,7 +127,7 @@ const contacts = [
 
 export const Contact = () => (
   <>
-    <Hero slides={[{ img: 'contact', alt: 'Charmadi Ghat road in Chikkamagaluru district', place: 'Charmadi Ghat' }]} title="Call, WhatsApp or" accent="visit">
+    <Hero slides={[{ img: 'contact', alt: 'Anvish Tours group photo in the gardens', place: 'On tour' }]} title="Call, WhatsApp or" accent="visit">
       {site.hours} in {site.area}.
     </Hero>
     <section className="has-bg section">

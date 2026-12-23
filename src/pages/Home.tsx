@@ -6,6 +6,7 @@ import { TripBuilder } from '../components/TripBuilder';
 import { highlights } from '../components/TourCard';
 import { Destinations, Faq } from '../components/Info';
 import { Services } from '../components/Services';
+import { Gallery } from '../components/Gallery';
 import { site } from '../data/site';
 import { tourSlug, tours } from '../data/tours';
 import { Visit } from './Others';
@@ -51,6 +52,7 @@ export default function Home() {
       </section>
 
       <Services />
+      <Gallery />
 
       <Destinations />
       <Steps />

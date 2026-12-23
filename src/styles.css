@@ -376,3 +376,13 @@ body::before { content:''; position:fixed; z-index:60; inset:0 auto auto 0; heig
 .menu,.pause { padding:0; }
 .bar a { line-height:1; }
 @media (prefers-reduced-motion: reduce) { body::before,.hero::before { display:none; } .tour-photo,.card,.people li { animation:none; } }
+
+/* ---------- client group gallery ---------- */
+.gallery-note { margin-top: 12px; color: var(--muted); max-width: 60ch; }
+.gallery-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; list-style: none; margin-top: 32px; }
+.gallery-grid figure { margin: 0; }
+.gallery-grid img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 18px; display: block; animation: img-in .9s cubic-bezier(.16,1,.3,1) both; }
+.gallery-grid li:nth-child(6) img, .gallery-grid li:nth-child(7) img { aspect-ratio: 4/3; object-position: center 30%; }
+.gallery-grid figcaption { margin-top: 8px; font-size: .95rem; color: var(--muted); }
+@media (max-width: 960px) { .gallery-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .gallery-grid figcaption { font-size: .85rem; } }

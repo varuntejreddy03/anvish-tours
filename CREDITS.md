@@ -65,3 +65,5 @@ Real photographs from Pexels and Unsplash, used under the Pexels License and Uns
 | Beach in the Andaman and Nicobar Islands | [Pexels photo 29175703](https://www.pexels.com/photo/29175703/) | Jayanth Muppaneni | Pexels License |
 | Kayaks at Minicoy, Lakshadweep | [Pexels photo 14646510](https://www.pexels.com/photo/14646510/) | Irshad RH | Pexels License |
 | Phi Phi Islands, Thailand | [Pexels photo 33053823](https://www.pexels.com/photo/33053823/) | Joonseok Park | Pexels License |
+
+Client group photographs (shared by Anvish Tours, Dec 2026) are used in the home gallery, people cards, service previews, heroes and section backdrops; EXIF orientation baked in, resized/cropped. Replaced weak stock: motorcycle, statue head, hoodie street, dark statue, US tour bus, parking-lot hero, repeated waterfall/Charminar/beach.

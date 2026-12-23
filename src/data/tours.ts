@@ -141,7 +141,7 @@ export const tours: Tour[] = [
   "region": "Karnataka",
   "weekdaysOnly": false,
   "img": "hampi-badami.webp",
-  "alt": "Badami cave temple",
+  "alt": "Stone temple at Hampi",
   "days": [
    [
     "Departure (Night Journey)"
@@ -173,7 +173,7 @@ export const tours: Tour[] = [
   "region": "Karnataka",
   "weekdaysOnly": false,
   "img": "mangalore-udupi.webp",
-  "alt": "Sri Krishna Matha, Udupi",
+  "alt": "Colourful temple gopuram",
   "days": [
    [
     "Journey Towards Mangalore"
@@ -445,7 +445,7 @@ export const tours: Tour[] = [
   "region": "Hyderabad",
   "weekdaysOnly": false,
   "img": "hyderabad-2.webp",
-  "alt": "Qutb Shahi Tombs, Hyderabad",
+  "alt": "Golconda Fort, Hyderabad",
   "days": [
    [
     "Departure by Bus (Night journey)"

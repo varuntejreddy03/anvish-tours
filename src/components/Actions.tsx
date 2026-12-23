@@ -10,7 +10,7 @@ export const Actions = ({ text, label = 'WhatsApp us' }: { text?: string; label?
 
 export const Closing = ({ title = 'Send us your date and head count' }: { title?: string }) => (
   <section className="closing">
-    <img src="/assets/images/hero/closing.webp" srcSet="/assets/images/hero/closing-s.webp 900w, /assets/images/hero/closing.webp 1600w" sizes="100vw" alt="Kovalam beach, Kerala" loading="lazy" data-parallax />
+    <img src="/assets/images/hero/closing.webp" srcSet="/assets/images/hero/closing-s.webp 900w, /assets/images/hero/closing.webp 1600w" sizes="100vw" alt="Anvish Tours group on monastery steps" loading="lazy" data-parallax />
     <div className="wrap closing-in"><h2 data-split>{title}</h2><Actions /></div>
   </section>
 );

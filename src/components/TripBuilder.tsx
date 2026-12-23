@@ -1,18 +1,16 @@
 import { useState } from 'react';
 import { MessageCircle } from 'lucide-react';
 import { seatSizes, wa } from '../data/site';
-import { tours } from '../data/tours';
 
-// Signature: real tours + real vehicle sizes, ending in a filled-in WhatsApp message.
+// Signature: own destination + real vehicle sizes, ending in a filled-in WhatsApp message.
 export function TripBuilder() {
-  const [tour, setTour] = useState('');
+  const [destination, setDestination] = useState('');
   const [seats, setSeats] = useState(20);
   const [date, setDate] = useState('');
   const [pickup, setPickup] = useState('');
-  const chosen = tours.find((t) => t.name === tour);
   const message = [
     'Hello Anvish Tours, I want a trip quote.',
-    `Tour: ${chosen ? chosen.name : 'My own route'}`,
+    `Destination: ${destination}`,
     `Vehicle: ${seats} seater`,
     `Date: ${date.split('-').reverse().join('-')}`,
     `Pickup: ${pickup}`,
@@ -21,11 +19,8 @@ export function TripBuilder() {
   return (
     <form className="booking" aria-label="Plan your trip" onSubmit={(e) => { e.preventDefault(); window.open(wa(message), '_blank', 'noopener'); }}>
       <div className="booking-fields">
-        <label className="grow">Tour
-          <select value={tour} onChange={(e) => setTour(e.target.value)}>
-            <option value="">My own route</option>
-            {tours.map((t) => <option key={t.name} value={t.name}>{t.name} ({t.duration})</option>)}
-          </select>
+        <label className="grow">Destination
+          <input value={destination} onChange={(e) => setDestination(e.target.value)} placeholder="Write your destination" autoComplete="off" />
         </label>
         <label>Vehicle
           <select value={seats} onChange={(e) => setSeats(+e.target.value)}>

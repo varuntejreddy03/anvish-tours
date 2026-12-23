@@ -7,7 +7,7 @@ export const site = {
     { display: '81479 67210', tel: '+918147967210' },
     { display: '83102 70198', tel: '+918310270198' },
   ],
-  locationUrl: 'https://share.google/1rYBj5b6f1IDIA2wA',
+  locationUrl: 'https://maps.app.goo.gl/oEmchXYsTHBTCPtd6',
   email: 'anvishtours@gmail.com',
   instagram: 'https://www.instagram.com/_anvish_tours_official_/',
   street: 'No 42, Vinayaka Sadana, Ittmadu Main Road, Opposite Gayathri Clinic, Banashankari 3rd Stage',
@@ -17,7 +17,9 @@ export const site = {
 };
 
 export const address = `${site.street}, ${site.city}`;
-export const mapQuery = encodeURIComponent(address);
+export const mapQuery = encodeURIComponent(`${site.name}, ${address}`);
+// Embedded map of the client's Google listing (resolved from locationUrl).
+export const mapEmbed = `https://www.google.com/maps?q=${mapQuery}&output=embed`;
 export const wa = (text = 'Hello Anvish Tours, I want a trip quote.') => `https://wa.me/${site.office.wa}?text=${encodeURIComponent(text)}`;
 
 export const seatSizes = [5, 7, 8, 9, 12, 14, 17, 20, 21, 22, 25, 26, 30, 32, 35, 40, 45, 49, 50, 60];

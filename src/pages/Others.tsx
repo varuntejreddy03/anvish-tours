@@ -6,7 +6,7 @@ import { tours } from '../data/tours';
 import { Enquiry, International as InternationalForm } from '../components/Forms';
 import { Hero } from '../components/Hero';
 import { Services } from '../components/Services';
-import { address, mapQuery, seatSizes, site, wa } from '../data/site';
+import { address, mapEmbed, seatSizes, site, wa } from '../data/site';
 import { Steps } from './Home';
 
 const directions = site.locationUrl;
@@ -22,7 +22,7 @@ export const Visit = () => (
         <Actions />
         <p><a className="btn ghost" href={directions} target="_blank" rel="noopener">Get directions</a></p>
       </div>
-      <iframe className="map" loading="lazy" title="Map to the Anvish Tours office" src={`https://www.google.com/maps?q=${mapQuery}&output=embed`} />
+      <iframe className="map" loading="lazy" title="Map to the Anvish Tours office" src={mapEmbed} />
     </div>
   </section>
 );
@@ -152,7 +152,7 @@ export const Contact = () => (
             <a className="btn" href={directions} target="_blank" rel="noopener">Get directions</a>
             <a className="btn ghost" href={site.instagram} target="_blank" rel="noopener">Instagram</a>
           </div>
-          <iframe className="map" loading="lazy" title="Map to the Anvish Tours office" src={`https://www.google.com/maps?q=${mapQuery}&output=embed`} />
+          <iframe className="map" loading="lazy" title="Map to the Anvish Tours office" src={mapEmbed} />
         </div>
       </div>
     </section>

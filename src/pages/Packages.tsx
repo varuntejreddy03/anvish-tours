@@ -1,5 +1,6 @@
 import { Backdrop } from '../components/Backdrop';
 import { useEffect, useState } from 'react';
+import { ArrowUpRight } from 'lucide-react';
 import { Closing } from '../components/Actions';
 import { TourCard } from '../components/TourCard';
 import { Hero } from '../components/Hero';
@@ -27,7 +28,7 @@ export default function Packages() {
   return (
     <>
       <Hero slides={[{ img: 'packages', alt: 'Ancient stone ruins at Hampi', place: 'Hampi' }]} title={`${tours.length} tours from`} accent="Bengaluru">
-        Prices on request.<br /><a className="btn" href="#custom">Plan your own route</a>
+        Prices on request.<br /><a className="btn" href="#custom"><ArrowUpRight size={18} aria-hidden />Plan your own route</a>
       </Hero>
 
       <section className="has-bg section listing">
@@ -49,7 +50,7 @@ export default function Packages() {
           </div>
           <p className="count" aria-live="polite">{shown.length} {shown.length === 1 ? 'tour' : 'tours'}</p>
           <div className="tour-grid">{shown.map((t) => <TourCard key={t.name} tour={t} />)}</div>
-          {!shown.length && <p>No fixed tour matches. <a className="btn small" href="#custom">Send us your own route</a></p>}
+          {!shown.length && <p>No fixed tour matches. <a className="btn small" href="#custom"><ArrowUpRight size={16} aria-hidden />Send us your own route</a></p>}
         </div>
       </section>
 

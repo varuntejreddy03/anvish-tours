@@ -1,5 +1,5 @@
 import { Backdrop } from '../components/Backdrop';
-import { Plane } from 'lucide-react';
+import { ArrowUpRight, Plane } from 'lucide-react';
 import { Closing } from '../components/Actions';
 import { Hero } from '../components/Hero';
 import { TripBuilder } from '../components/TripBuilder';
@@ -40,7 +40,7 @@ export default function Home() {
 
       <section className="has-bg rail" data-rail>
 <Backdrop img="rail" />
-        <div className="wrap head"><h2 data-split>Where we <em>go</em></h2><a className="btn" href="/packages/">All {tours.length} tours</a></div>
+        <div className="wrap head"><h2 data-split>Where we <em>go</em></h2><a className="btn" href="/packages/"><ArrowUpRight size={18} aria-hidden />All {tours.length} tours</a></div>
         <div className="track">
           {featured.map((t) => (
             <a className="card" key={t.name} href={`/packages/#${tourSlug(t)}`}>

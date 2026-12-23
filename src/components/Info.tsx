@@ -1,5 +1,6 @@
 import { Backdrop } from './Backdrop';
-import { MessageCircle } from 'lucide-react';
+import { ChevronDown } from 'lucide-react';
+import { WhatsAppIcon } from './Icons';
 import { destinations, seatSizes, wa } from '../data/site';
 import { tours } from '../data/tours';
 
@@ -14,7 +15,7 @@ export const Destinations = () => (
             <img src={`/assets/images/real/${d.img}`} alt={d.alt} width="1200" height="800" loading="lazy" />
             <h3>{d.name}</h3>
             <p>{d.places}</p>
-            <a className="btn small" href={wa(`Hello Anvish Tours, I want details for the ${d.name} tour.`)}><MessageCircle size={16} aria-hidden />Ask on WhatsApp</a>
+            <a className="btn small" href={wa(`Hello Anvish Tours, I want details for the ${d.name} tour.`)}><WhatsAppIcon size={16} aria-hidden />Ask on WhatsApp</a>
           </li>
         ))}
       </ul>
@@ -37,7 +38,7 @@ export const Faq = () => (
     <div className="wrap split">
       <h2 data-split>Before you <em>ask</em></h2>
       <div className="faq">
-        {questions.map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}
+        {questions.map(([q, a]) => <details key={q}><summary>{q}<ChevronDown size={20} aria-hidden /></summary><p>{a}</p></details>)}
       </div>
     </div>
   </section>

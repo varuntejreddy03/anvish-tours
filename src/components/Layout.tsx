@@ -1,5 +1,6 @@
 import { useState } from 'react';
-import { Menu, MessageCircle, Phone, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
+import { PhoneIcon, WhatsAppIcon } from './Icons';
 import { address, destinations, nav, site, wa } from '../data/site';
 import { Backdrop } from './Backdrop';
 
@@ -15,13 +16,13 @@ export function Header({ path }: { path: string }) {
         <nav id="nav" className="nav" aria-label="Main">
           {nav.map(([href, label]) => <a key={href} href={href} aria-current={path === href ? 'page' : undefined}>{label}</a>)}
           <div className="menu-actions">
-            <a className="btn" href={wa()}><MessageCircle size={18} aria-hidden />WhatsApp us</a>
-            <a className="btn light" href={`tel:${site.phone.tel}`}><Phone size={18} aria-hidden />{site.phone.display}</a>
+            <a className="btn" href={wa()}><WhatsAppIcon size={18} aria-hidden />WhatsApp us</a>
+            <a className="btn light" href={`tel:${site.phone.tel}`}><PhoneIcon size={18} aria-hidden />{site.phone.display}</a>
           </div>
         </nav>
         <div className="nav-end">
-          <a className="round" href={`tel:${site.phone.tel}`} aria-label={`Call ${site.phone.display}`}><Phone size={18} aria-hidden /><span>{site.phone.display}</span></a>
-          <a className="btn small plan" href={wa()}><MessageCircle size={16} aria-hidden />Plan a trip</a>
+          <a className="round" href={`tel:${site.phone.tel}`} aria-label={`Call ${site.phone.display}`}><PhoneIcon size={18} aria-hidden /><span>{site.phone.display}</span></a>
+          <a className="btn small plan" href={wa()}><WhatsAppIcon size={16} aria-hidden />Plan a trip</a>
           <button className="menu" aria-expanded={open} aria-controls="nav" aria-label={open ? 'Close menu' : 'Open menu'} onClick={() => setOpen(!open)}>
             {open ? <X /> : <Menu />}
           </button>
@@ -37,7 +38,7 @@ export function Footer() {
       <Backdrop img="footer" />
       <div className="wrap footer-top">
         <p className="footer-line">Where is your group <em>going next?</em></p>
-        <a className="btn" href={wa()}><MessageCircle size={18} aria-hidden />WhatsApp us</a>
+        <a className="btn" href={wa()}><WhatsAppIcon size={18} aria-hidden />WhatsApp us</a>
       </div>
       <div className="wrap footer-cols">
         <div className="footer-about">
@@ -74,7 +75,7 @@ export function Footer() {
 
 export const MobileBar = () => (
   <div className="bar">
-    <a href={`tel:${site.phone.tel}`}><Phone size={20} aria-hidden />Call</a>
-    <a href={wa()}><MessageCircle size={20} aria-hidden />WhatsApp</a>
+    <a href={`tel:${site.phone.tel}`}><PhoneIcon size={20} aria-hidden />Call</a>
+    <a href={wa()}><WhatsAppIcon size={20} aria-hidden />WhatsApp</a>
   </div>
 );

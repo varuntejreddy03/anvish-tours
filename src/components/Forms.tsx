@@ -1,6 +1,6 @@
 import { Backdrop } from './Backdrop';
 import { useState, type FormEvent } from 'react';
-import { MessageCircle } from 'lucide-react';
+import { WhatsAppIcon } from './Icons';
 import { services, wa } from '../data/site';
 
 // No backend: each form opens WhatsApp with the filled lines. Empty fields are left out.
@@ -12,7 +12,7 @@ const send = (intro: string) => (e: FormEvent<HTMLFormElement>) => {
 
 const Submit = () => (
   <>
-    <button className="btn" type="submit"><MessageCircle size={18} aria-hidden />Send on WhatsApp</button>
+    <button className="btn" type="submit"><WhatsAppIcon size={18} aria-hidden />Send on WhatsApp</button>
     <p className="hint">WhatsApp opens with your details filled in. Press send there.</p>
   </>
 );

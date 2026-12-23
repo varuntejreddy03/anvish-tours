@@ -1,5 +1,6 @@
 import { Backdrop } from '../components/Backdrop';
-import { BriefcaseBusiness, Mail, MessageCircle, Phone, UserRound, UsersRound } from 'lucide-react';
+import { ArrowUpRight, BriefcaseBusiness, MapPin, UserRound, UsersRound } from 'lucide-react';
+import { InstagramIcon, MailIcon, PhoneIcon, WhatsAppIcon } from '../components/Icons';
 import { Actions, Closing } from '../components/Actions';
 import { Destinations, Faq } from '../components/Info';
 import { tours } from '../data/tours';
@@ -20,7 +21,7 @@ export const Visit = () => (
         <address>{address}</address>
         <p>Opposite Gayathri Clinic. {site.hours}.</p>
         <Actions />
-        <p><a className="btn ghost" href={directions} target="_blank" rel="noopener">Get directions</a></p>
+        <p><a className="btn ghost" href={directions} target="_blank" rel="noopener"><MapPin size={18} aria-hidden />Get directions</a></p>
       </div>
       <iframe className="map" loading="lazy" title="Map to the Anvish Tours office" src={mapEmbed} />
     </div>
@@ -59,7 +60,7 @@ export const About = () => (
             <li key={name}>
               <img src={`/assets/images/real/${img}.webp`} alt={alt} loading="lazy" width="1100" height="800" />
               <h3>{name}</h3>
-              <a className="btn small ghost" href={wa(`Hello Anvish Tours, I want to plan ${trip}.`)}>Plan {trip}</a>
+              <a className="btn small ghost" href={wa(`Hello Anvish Tours, I want to plan ${trip}.`)}><WhatsAppIcon size={16} aria-hidden />Plan {trip}</a>
             </li>
           ))}
         </ul>
@@ -119,10 +120,10 @@ export const International = () => (
 );
 
 const contacts = [
-  [Phone, 'Call', site.phone.display, `tel:${site.phone.tel}`, 'Call now'],
-  ...site.extraPhones.map((p) => [Phone, 'Phone', p.display, `tel:${p.tel}`, 'Call now'] as const),
-  [MessageCircle, 'WhatsApp', site.office.display, wa(), 'Open chat'],
-  [Mail, 'Email', site.email, `mailto:${site.email}`, 'Write to us'],
+  [PhoneIcon, 'Call', site.phone.display, `tel:${site.phone.tel}`, 'Call now'],
+  ...site.extraPhones.map((p) => [PhoneIcon, 'Phone', p.display, `tel:${p.tel}`, 'Call now'] as const),
+  [WhatsAppIcon, 'WhatsApp', site.office.display, wa(), 'Open chat'],
+  [MailIcon, 'Email', site.email, `mailto:${site.email}`, 'Write to us'],
 ] as const;
 
 export const Contact = () => (
@@ -134,7 +135,7 @@ export const Contact = () => (
 <Backdrop img="contacts" />
       <ul className="wrap cards" data-stagger>
         {contacts.map(([Icon, label, value, href, action]) => (
-          <li key={`${label}-${value}`}><Icon size={28} aria-hidden /><h2>{label}</h2><p>{value}</p><a className="btn small ghost" href={href}>{action}</a></li>
+          <li key={`${label}-${value}`}><Icon size={28} aria-hidden /><h2>{label}</h2><p>{value}</p><a className="btn small ghost" href={href}><ArrowUpRight size={16} aria-hidden />{action}</a></li>
         ))}
       </ul>
     </section>
@@ -149,8 +150,8 @@ export const Contact = () => (
           <h2 data-split>Find the <em>office</em></h2>
           <address>{address}</address>
           <div className="actions" data-reveal>
-            <a className="btn" href={directions} target="_blank" rel="noopener">Get directions</a>
-            <a className="btn ghost" href={site.instagram} target="_blank" rel="noopener">Instagram</a>
+            <a className="btn" href={directions} target="_blank" rel="noopener"><MapPin size={18} aria-hidden />Get directions</a>
+            <a className="btn ghost" href={site.instagram} target="_blank" rel="noopener"><InstagramIcon size={18} aria-hidden />Instagram</a>
           </div>
           <iframe className="map" loading="lazy" title="Map to the Anvish Tours office" src={mapEmbed} />
         </div>
@@ -162,7 +163,7 @@ export const Contact = () => (
 
 export const NotFound = () => (
   <>
-    <Title h1="This page is not here"><a className="btn" href="/">Go to the home page</a> <a className="btn ghost" href="/packages/">See the tours</a></Title>
+    <Title h1="This page is not here"><a className="btn" href="/"><ArrowUpRight size={18} aria-hidden />Go to the home page</a> <a className="btn ghost" href="/packages/"><ArrowUpRight size={18} aria-hidden />See the tours</a></Title>
     <Closing />
   </>
 );

@@ -10,8 +10,7 @@ export function Header({ path }: { path: string }) {
     <header className={open ? 'header open' : 'header'} onKeyDown={(e) => e.key === 'Escape' && setOpen(false)}>
       <div className="navbar">
         <a className="brand" href="/" aria-label={`${site.name}, home`}>
-          <img src="/assets/logo-mark.webp" alt="" width="40" height="40" />
-          <span>Anvish<small>Tours &amp; Travels</small></span>
+          <img src="/assets/logo-mark.webp" alt="Anvish Tours & Travels" width="602" height="395" />
         </a>
         <nav id="nav" className="nav" aria-label="Main">
           {nav.map(([href, label]) => <a key={href} href={href} aria-current={path === href ? 'page' : undefined}>{label}</a>)}

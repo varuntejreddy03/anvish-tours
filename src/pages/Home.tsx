@@ -7,6 +7,7 @@ import { highlights } from '../components/TourCard';
 import { Destinations, Faq } from '../components/Info';
 import { Services } from '../components/Services';
 import { Gallery } from '../components/Gallery';
+import { Reviews } from '../components/Reviews';
 import { site } from '../data/site';
 import { tourSlug, tours } from '../data/tours';
 import { Visit } from './Others';
@@ -53,6 +54,7 @@ export default function Home() {
 
       <Services />
       <Gallery />
+      <Reviews />
 
       <Destinations />
       <Steps />
